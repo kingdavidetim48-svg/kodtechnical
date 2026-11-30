@@ -1,3 +1,5 @@
+"use client";
+
 import * as React from "react";
 import { cn } from "@/lib/utils";
 
@@ -9,29 +11,37 @@ export interface ButtonProps
 }
 
 export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ className, variant = "primary", size = "md", icon, children, disabled, ...props }, ref) => {
+  ({
+    className,
+    variant = "primary",
+    size = "md",
+    icon,
+    children,
+    disabled,
+    ...props
+  }, ref) => {
     const baseStyles =
-      "relative inline-flex items-center justify-center font-semibold uppercase tracking-wider transition-all duration-200 ease-industrial focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-primary focus-visible:ring-offset-2 focus-visible:ring-offset-charcoal-void disabled:opacity-50 disabled:pointer-events-none active:translate-y-[1px] group";
+      "relative inline-flex items-center justify-center font-semibold tracking-normal transition-all duration-200 ease-in-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none active:translate-y-[1px] group";
 
     const sizeStyles = {
       sm: "h-9 px-3.5 text-xs rounded-sm gap-1.5",
       md: "h-11 px-5 text-sm rounded-sm gap-2",
-      lg: "h-13 px-7 text-base rounded-md gap-2.5",
+      lg: "h-13 px-7 text-base rounded-sm gap-2.5",
     };
 
     const variantStyles = {
       primary:
-        "bg-gradient-to-r from-[#C5A059] via-[#D4AF37] to-[#B28D46] text-[#06080D] font-bold border border-[#F4E7BD]/50 shadow-sm hover:shadow-gold-glow hover:brightness-105 transition-all",
+        "bg-[#C5A059] text-[#FAFAFA] font-bold border border-transparent shadow-sm hover:bg-[#B28D46] hover:shadow-gold-glow transition-all",
       gold:
-        "bg-gradient-to-r from-[#C5A059] via-[#D4AF37] to-[#B28D46] text-[#06080D] font-bold border border-[#F4E7BD]/50 shadow-sm hover:shadow-gold-glow hover:brightness-105 transition-all",
+        "bg-[#C5A059] text-[#FAFAFA] font-bold border border-transparent shadow-sm hover:bg-[#B28D46] hover:shadow-gold-glow transition-all",
       secondary:
-        "bg-[#111622] text-[#F8FAFC] border border-white/10 hover:border-[#C5A059]/60 hover:bg-[#171E2D] hover:text-white transition-all shadow-sm",
+        "bg-transparent text-[#1E293B] border border-[#1E293B]/20 font-semibold hover:bg-[#F5F7FA] hover:border-[#C5A059] transition-all",
       ghost:
-        "bg-transparent text-[#C5A059] hover:text-[#F4E7BD] font-mono lowercase tracking-normal px-0 hover:bg-transparent transition-colors",
+        "bg-transparent text-[#C5A059] hover:text-[#B28D46] font-mono lowercase tracking-normal px-0 hover:bg-transparent transition-colors",
       outline:
-        "bg-transparent text-[#F8FAFC] border border-white/20 hover:border-[#C5A059] hover:text-[#C5A059] transition-all",
+        "bg-transparent text-[#1E293B] border border-[#1E293B] hover:bg-[#1E293B] hover:text-white transition-all",
       dark:
-        "bg-[#0E121A] text-[#FDFCF7] border border-[#0E121A] hover:bg-[#1A1D20] hover:border-[#C5A059]/50 transition-all",
+        "bg-[#1E293B] text-[#FAFAFA] border border-[#1E293B] hover:bg-[#0F172A] hover:border-[#C5A059] transition-all",
     };
 
     return (

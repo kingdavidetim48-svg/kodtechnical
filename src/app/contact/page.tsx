@@ -37,7 +37,7 @@ export default function ContactPage() {
   )}`;
 
   return (
-    <div className="flex flex-col bg-[#06080D]">
+    <div className="flex flex-col bg-[#FAFAFA]">
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "/" },
@@ -46,36 +46,36 @@ export default function ContactPage() {
       />
 
       {/* ── HEADER SECTION ── */}
-      <section className="relative py-20 sm:py-28 bg-[#0B0E17] border-b border-white/[0.08] overflow-hidden">
+      <section className="relative py-16 sm:py-24 bg-[#FAFAFA] border-b border-[#EFF3F7] overflow-hidden">
         <div
-          className="absolute inset-0 opacity-[0.035] pointer-events-none select-none"
+          className="absolute inset-0 opacity-[0.025] pointer-events-none select-none"
           aria-hidden="true"
           style={{
             backgroundImage:
-              "radial-gradient(circle at 1px 1px, rgba(255,255,255,0.7) 1px, transparent 0)",
+              "radial-gradient(circle at 1px 1px, rgba(100,116,123,0.2) 1px, transparent 0)",
             backgroundSize: "32px 32px",
           }}
         />
         <div
-          className="absolute top-0 right-10 w-[500px] h-[500px] opacity-[0.07] pointer-events-none"
+          className="absolute top-0 right-10 w-[500px] h-[500px] opacity-[0.05] pointer-events-none"
           aria-hidden="true"
           style={{
             background: "radial-gradient(circle, #C5A059 0%, transparent 70%)",
           }}
         />
-        <div className="absolute top-0 inset-x-0 gold-hairline opacity-60" aria-hidden="true" />
+        <div className="absolute top-0 inset-x-0 gold-hairline opacity-40" aria-hidden="true" />
 
         <Container size="default">
           <Reveal direction="up">
             <div className="flex flex-col items-start gap-4 max-w-3xl">
-              <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#C5A059] flex items-center gap-2">
+              <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#8C733E] flex items-center gap-2">
                 <span className="w-1.5 h-1.5 bg-[#C5A059]" />
-                FACILITY &amp; TECHNICAL DISPATCH &bull; PORT HARCOURT
+                FACILITY & TECHNICAL DISPATCH &bull; PORT HARCOURT
               </span>
-              <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight text-industrial-white leading-[1.08]">
+              <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight text-[#1E293B] leading-[1.08]">
                 Connect with Our <span className="text-gradient-gold">Engineering Operations Desk</span>
               </h1>
-              <p className="text-base sm:text-lg text-industrial-platinum/90 leading-relaxed font-normal mt-1">
+              <p className="text-base sm:text-lg text-[#64748B] leading-relaxed font-normal mt-1">
                 Whether responding to critical pump downtime, scheduling precision laser alignment, or discussing plant turnaround machining, our engineering team in Port Harcourt is available for technical consultation.
               </p>
             </div>
@@ -84,7 +84,7 @@ export default function ContactPage() {
       </section>
 
       {/* ── MAIN WORKSPACE: CONTACT CHANNELS & INTERACTIVE ENQUIRY FORM ── */}
-      <section className="py-20 sm:py-28 bg-[#06080D] border-b border-white/[0.08]" aria-labelledby="contact-coordinates-heading">
+      <section className="py-20 sm:py-28 bg-[#FAFAFA] border-b border-[#EFF3F7]" aria-labelledby="contact-coordinates-heading">
         <Container size="default">
           <h2 id="contact-coordinates-heading" className="sr-only">
             Contact Information and Technical Enquiry
@@ -95,14 +95,14 @@ export default function ContactPage() {
             <div className="lg:col-span-5 flex flex-col gap-6">
               <Reveal direction="up">
                 <div className="flex flex-col gap-2">
-                  <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#C5A059] flex items-center gap-2">
+                  <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#8C733E] flex items-center gap-2">
                     <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                     VERIFIED DIRECT CHANNELS
                   </span>
-                  <h3 className="font-display text-2xl font-bold text-industrial-white">
+                  <h3 className="font-display text-2xl font-extrabold text-[#1E293B]">
                     Direct Operational Coordinates
                   </h3>
-                  <p className="text-xs sm:text-sm text-industrial-silver leading-relaxed">
+                  <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
                     Connect immediately with our Port Harcourt engineering office via telephone, direct email, or field dispatch.
                   </p>
                 </div>
@@ -110,7 +110,7 @@ export default function ContactPage() {
 
               <RevealGroup staggerMs={75} className="flex flex-col gap-6">
                 {/* Primary Hotline Card */}
-                <div className="p-7 rounded-sm bg-[#111622] border border-white/[0.08] hover:border-[#C5A059]/60 flex flex-col gap-3.5 card-gold-top card-hover-gold">
+                <div className="p-7 rounded-sm bg-white border border-[#EFF3F7] hover:border-[#C5A059]/50 flex flex-col gap-3.5 shadow-[0_4px_14px_rgba(30,41,59,0.06)]">
                   <div className="flex items-center justify-between">
                     <span className="font-mono text-xs font-bold uppercase text-[#C5A059]">
                       PRIMARY TECHNICAL LINE
@@ -119,17 +119,17 @@ export default function ContactPage() {
                   </div>
                   <a
                     href={`tel:${COMPANY_INFO.primaryPhoneRaw}`}
-                    className="font-mono text-xl sm:text-2xl font-bold text-industrial-white hover:text-[#F4E7BD] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] rounded-sm w-fit"
+                    className="font-mono text-xl sm:text-2xl font-extrabold text-[#1E293B] hover:text-[#C5A059] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] rounded-sm w-fit"
                   >
                     {COMPANY_INFO.primaryPhone}
                   </a>
-                  <p className="text-xs text-industrial-silver leading-relaxed">
+                  <p className="text-xs text-[#64748B] leading-relaxed">
                     Direct connection for urgent maintenance mobilization, equipment breakdowns, and turnaround coordination.
                   </p>
                   <div className="pt-2">
                     <a
                       href={`tel:${COMPANY_INFO.primaryPhoneRaw}`}
-                      className="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-[#C5A059]/15 border border-[#C5A059]/40 text-[#F4E7BD] font-mono text-xs font-bold uppercase hover:bg-[#C5A059]/25 transition-colors"
+                      className="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-[#C5A059]/10 border border-[#C5A059]/30 text-[#1E293B] font-mono text-xs font-bold uppercase hover:bg-[#C5A059]/15 transition-colors"
                     >
                       <Phone className="w-3.5 h-3.5" aria-hidden="true" />
                       <span>Dial Primary Phone</span>
@@ -138,23 +138,23 @@ export default function ContactPage() {
                 </div>
 
                 {/* Alternate Phone Card */}
-                <div className="p-7 rounded-sm bg-[#111622] border border-white/[0.08] hover:border-[#C5A059]/60 flex flex-col gap-3.5 card-hover-gold">
-                  <span className="font-mono text-xs font-bold uppercase text-industrial-silver">
+                <div className="p-7 rounded-sm bg-white border border-[#EFF3F7] hover:border-[#C5A059]/50 flex flex-col gap-3.5 shadow-[0_4px_14px_rgba(30,41,59,0.06)]">
+                  <span className="font-mono text-xs font-bold uppercase text-[#94A3B8]">
                     ALTERNATE TECHNICAL LINE
                   </span>
                   <a
                     href={`tel:${COMPANY_INFO.alternatePhoneRaw}`}
-                    className="font-mono text-lg sm:text-xl font-bold text-industrial-white hover:text-[#F4E7BD] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] rounded-sm w-fit"
+                    className="font-mono text-lg sm:text-xl font-extrabold text-[#1E293B] hover:text-[#C5A059] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] rounded-sm w-fit"
                   >
                     {COMPANY_INFO.alternatePhone}
                   </a>
-                  <p className="text-xs text-industrial-silver leading-relaxed">
+                  <p className="text-xs text-[#64748B] leading-relaxed">
                     Office inquiries, scheduled procurement follow-ups, and machine shop work orders.
                   </p>
                   <div className="pt-2">
                     <a
                       href={`tel:${COMPANY_INFO.alternatePhoneRaw}`}
-                      className="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-[#0B0E17] border border-white/10 text-industrial-platinum font-mono text-xs font-bold uppercase hover:bg-white/10 transition-colors"
+                      className="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-[#F5F7FA] border border-[#EFF3F7] text-[#1E293B] font-mono text-xs font-bold uppercase hover:bg-[#EFF3F7] transition-colors"
                     >
                       <Phone className="w-3.5 h-3.5 text-[#C5A059]" aria-hidden="true" />
                       <span>Dial Alternate Phone</span>
@@ -163,23 +163,23 @@ export default function ContactPage() {
                 </div>
 
                 {/* Email Card */}
-                <div className="p-7 rounded-sm bg-[#111622] border border-white/[0.08] hover:border-[#C5A059]/60 flex flex-col gap-3.5 card-hover-gold">
-                  <span className="font-mono text-xs font-bold uppercase text-telemetry-cyan">
+                <div className="p-7 rounded-sm bg-white border border-[#EFF3F7] hover:border-[#C5A059]/50 flex flex-col gap-3.5 shadow-[0_4px_14px_rgba(30,41,59,0.06)]">
+                  <span className="font-mono text-xs font-bold uppercase text-[#06B6D4]">
                     TECHNICAL CORRESPONDENCE &amp; RFQs
                   </span>
                   <a
                     href={`mailto:${COMPANY_INFO.primaryEmail}`}
-                    className="font-mono text-base sm:text-lg font-bold text-industrial-white hover:text-[#F4E7BD] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] rounded-sm w-fit break-all"
+                    className="font-mono text-base sm:text-lg font-extrabold text-[#1E293B] hover:text-[#C5A059] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] rounded-sm w-fit break-all"
                   >
                     {COMPANY_INFO.primaryEmail}
                   </a>
-                  <p className="text-xs text-industrial-silver leading-relaxed">
+                  <p className="text-xs text-[#64748B] leading-relaxed">
                     Send technical drawings, equipment datasheets, vibration logs, and formal Request for Quotation (RFQ) packages.
                   </p>
                   <div className="pt-2">
                     <a
                       href={`mailto:${COMPANY_INFO.primaryEmail}?subject=Technical%20Inquiry%20%E2%80%94%20KOD%20Technical%20Services`}
-                      className="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-telemetry-cyan/10 border border-telemetry-cyan/30 text-telemetry-cyan font-mono text-xs font-bold uppercase hover:bg-telemetry-cyan/20 transition-colors"
+                      className="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-[#06B6D4]/10 border border-[#06B6D4]/30 text-[#06B6D4] font-mono text-xs font-bold uppercase hover:bg-[#06B6D4]/20 transition-colors"
                     >
                       <Mail className="w-3.5 h-3.5" aria-hidden="true" />
                       <span>Send Direct Email</span>
@@ -188,22 +188,22 @@ export default function ContactPage() {
                 </div>
 
                 {/* WhatsApp Quick Dispatch */}
-                <div className="p-7 rounded-sm bg-telemetry-green/5 border border-telemetry-green/30 flex flex-col gap-3.5 card-hover">
-                  <div className="flex items-center gap-2 text-telemetry-green font-mono text-xs font-bold uppercase">
+                <div className="p-7 rounded-sm bg-[#10B981]/5 border border-[#10B981]/20 flex flex-col gap-3.5 shadow-[0_4px_14px_rgba(30,41,59,0.06)]">
+                  <div className="flex items-center gap-2 text-[#10B981] font-mono text-xs font-bold uppercase">
                     <MessageSquare className="w-4 h-4" aria-hidden="true" />
                     <span>DIRECT WHATSAPP DISPATCH</span>
                   </div>
-                  <h4 className="font-display text-base font-bold text-industrial-white">
+                  <h4 className="font-display text-base font-extrabold text-[#1E293B]">
                     Field Engineer WhatsApp Connect
                   </h4>
-                  <p className="text-xs text-industrial-platinum leading-relaxed">
+                  <p className="text-xs text-[#64748B] leading-relaxed">
                     Rapidly transmit photos of machinery nameplates, damaged impellers, or urgent mobilization queries directly to our technical duty line.
                   </p>
                   <a
                     href={COMPANY_INFO.whatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-sm bg-telemetry-green text-[#06080D] font-mono text-xs font-bold uppercase tracking-wider hover:bg-emerald-400 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-telemetry-green w-fit"
+                    className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-sm bg-[#10B981] text-[#1E293B] font-mono text-xs font-bold uppercase tracking-wider hover:bg-[#059669] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10B981] w-fit"
                   >
                     <span>Open WhatsApp (+234 803 727 0249)</span>
                     <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -223,46 +223,46 @@ export default function ContactPage() {
       </section>
 
       {/* ── SECTION 3: WORKSHOP LOCATION & OPERATIONAL HOURS ── */}
-      <section className="py-20 sm:py-28 bg-[#0B0E17] border-b border-white/[0.08]" aria-labelledby="facility-location-heading">
+      <section className="py-20 sm:py-28 bg-[#FAFAFA] border-b border-[#EFF3F7]" aria-labelledby="facility-location-heading">
         <Container size="default">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Left 6 Columns: Address & Operating Protocol */}
             <div className="lg:col-span-6 flex flex-col gap-6">
               <Reveal direction="up">
-                <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#C5A059] flex items-center gap-2">
+                <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#8C733E] flex items-center gap-2">
                   <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                   PHYSICAL FACILITY
                 </span>
-                <h2 id="facility-location-heading" className="font-display text-3xl font-bold text-industrial-white mt-1 leading-tight">
-                  Port Harcourt Workshop &amp; Head Office
+                <h2 id="facility-location-heading" className="font-display text-3xl font-extrabold text-[#1E293B] mt-1 leading-tight">
+                  Port Harcourt Workshop & Head Office
                 </h2>
-                <p className="text-sm sm:text-base text-industrial-platinum/90 leading-relaxed mt-3">
+                <p className="text-sm sm:text-base text-[#64748B] leading-relaxed mt-3">
                   Our primary machine shop and engineering center is strategically located in Port Harcourt to service operating facilities across Rivers State, Bayelsa, Delta, and the wider Niger Delta petroleum corridor.
                 </p>
 
-                <div className="p-7 rounded-sm bg-[#111622] border border-white/[0.08] flex flex-col gap-4 mt-6 shadow-sm">
+                <div className="p-7 rounded-sm bg-white border border-[#EFF3F7] flex flex-col gap-4 mt-6 shadow-[0_4px_14px_rgba(30,41,59,0.06)]">
                   <div className="flex items-start gap-3.5">
                     <MapPin className="w-5 h-5 text-[#C5A059] shrink-0 mt-0.5" aria-hidden="true" />
                     <div className="flex flex-col gap-1">
-                      <span className="font-mono text-xs font-bold uppercase text-industrial-silver">
+                      <span className="font-mono text-xs font-bold uppercase text-[#94A3B8]">
                         Official Physical Address:
                       </span>
-                      <span className="text-sm font-mono text-industrial-white leading-relaxed">
+                      <span className="text-sm font-mono text-[#1E293B] leading-relaxed">
                         {COMPANY_INFO.headquarters}
                       </span>
                     </div>
                   </div>
 
-                  <div className="flex items-start gap-3.5 pt-3.5 border-t border-white/[0.06]">
+                  <div className="flex items-start gap-3.5 pt-3.5 border-t border-[#EFF3F7]">
                     <Clock className="w-5 h-5 text-[#C5A059] shrink-0 mt-0.5" aria-hidden="true" />
                     <div className="flex flex-col gap-1">
-                      <span className="font-mono text-xs font-bold uppercase text-industrial-silver">
+                      <span className="font-mono text-xs font-bold uppercase text-[#94A3B8]">
                         Operating Hours:
                       </span>
-                      <span className="text-sm text-industrial-platinum font-mono">
+                      <span className="text-sm text-[#1E293B] font-mono">
                         {COMPANY_INFO.operatingHours}
                       </span>
-                      <span className="text-xs text-industrial-silver">
+                      <span className="text-xs text-[#64748B]">
                         Emergency callout available for unscheduled plant shutdowns and critical breakdowns.
                       </span>
                     </div>
@@ -274,11 +274,11 @@ export default function ContactPage() {
                     href={mapSearchUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-5 py-3 rounded-sm bg-[#111622] border border-white/15 text-industrial-white font-mono text-xs font-bold uppercase tracking-wider hover:border-[#C5A059] hover:text-[#F4E7BD] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059]"
+                    className="inline-flex items-center gap-2 px-5 py-3 rounded-sm bg-white border border-[#EFF3F7] text-[#1E293B] font-mono text-xs font-bold uppercase tracking-wider hover:border-[#C5A059] hover:text-[#C5A059] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059]"
                   >
                     <MapPin className="w-4 h-4 text-[#C5A059]" aria-hidden="true" />
                     <span>View Location on Google Maps</span>
-                    <ExternalLink className="w-3.5 h-3.5 text-industrial-silver" aria-hidden="true" />
+                    <ExternalLink className="w-3.5 h-3.5 text-[#94A3B8]" aria-hidden="true" />
                   </a>
                 </div>
               </Reveal>
@@ -287,18 +287,18 @@ export default function ContactPage() {
             {/* Right 6 Columns: Technical RFQ Preparation Checklist */}
             <div className="lg:col-span-6">
               <Reveal direction="left" delay={150}>
-                <div className="p-8 sm:p-10 rounded-sm bg-[#111622] border border-[#C5A059]/30 flex flex-col gap-4 card-gold-top shadow-[0_20px_50px_rgba(0,0,0,0.7)]">
-                  <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#C5A059]">
+                <div className="p-8 sm:p-10 rounded-sm bg-white border border-[#C5A059]/30 flex flex-col gap-4 shadow-[0_4px_14px_rgba(30,41,59,0.06)]">
+                  <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#8C733E]">
                     ENGINEERING RFQ CHECKLIST
                   </span>
-                  <h3 className="font-display text-xl font-bold text-industrial-white">
+                  <h3 className="font-display text-xl font-extrabold text-[#1E293B]">
                     Preparing Your Scope for Rapid Assessment
                   </h3>
-                  <p className="text-xs sm:text-sm text-industrial-silver leading-relaxed">
+                  <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
                     To accelerate engineering review and provide accurate technical recommendations, please include as much of the following data as possible when contacting our desk:
                   </p>
 
-                  <ul className="flex flex-col gap-3 text-xs sm:text-sm text-industrial-platinum/90 font-mono pt-2">
+                  <ul className="flex flex-col gap-3 text-xs sm:text-sm text-[#64748B] font-mono pt-2">
                     <li className="flex items-start gap-2.5">
                       <span className="text-[#C5A059] font-bold">01.</span>
                       <span><strong>Equipment Identity:</strong> Make, model, casing configuration (e.g., end-suction, horizontal split-case, multi-stage), and nameplate serial number.</span>

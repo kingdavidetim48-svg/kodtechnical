@@ -3,10 +3,10 @@
  *
  * Dispatches verified RFQ packages to KOD Technical Services via Formspree.
  * Formspree forwards the submission to the configured notification recipient
- * (info@kodtechnical.com) set via the Formspree dashboard.
+ * (aetim8273@gmail.com) set via the Formspree dashboard.
  *
  * Integration notes:
- * - POST to https://formspree.io/f/mnpaljrr (or FORMSPREE_ENDPOINT env var)
+ * - POST to https://formspree.io/f/moedwrob (or FORMSPREE_ENDPOINT env var)
  * - Content-Type: application/json
  * - Accept: application/json  (required to get JSON back, not HTML redirect)
  * - Formspree returns { ok: true, next: "..." } on success (HTTP 200)
@@ -36,11 +36,11 @@ export interface EmailDispatchResult {
 /**
  * The Formspree endpoint. This is a public form ID, not a secret API key.
  * Configure FORMSPREE_ENDPOINT in your environment to override the default.
- * Default: https://formspree.io/f/mnpaljrr
+ * Default: https://formspree.io/f/moedwrob
  */
 function getFormspreeEndpoint(): string {
   return (
-    process.env.FORMSPREE_ENDPOINT || "https://formspree.io/f/mnpaljrr"
+    process.env.FORMSPREE_ENDPOINT || "https://formspree.io/f/moedwrob"
   );
 }
 

@@ -3,58 +3,51 @@
 @tailwind utilities;
 
 /* ============================================================
-   KOD TECHNICAL SERVICES — GLOBAL DESIGN SYSTEM CSS TOKENS
-   Source of truth: DESIGN_SYSTEM.md v2.0.0
+   KOD TECHNICAL SERVICES — LIGHT-MODE-FIRST GLOBAL DESIGN SYSTEM
+   Visual Direction: Professional, Industrial Engineering, Oil & Gas
+   Source: Redesign per client brief — lighter design, simpler navigation,
+   stronger typography, closer alignment with kodtechnical.com
    ============================================================ */
 
+/* --- Color Palette: Light-Theme Professional Industrial --- */
 :root {
-  /* --- Color Palette: Deep Charcoal / Near-Black Architectural Canvas --- */
-  --color-charcoal-void: #06080d;
-  --color-charcoal-base: #0b0e17;
-  --color-charcoal-surface: #111622;
-  --color-charcoal-elevated: #171e2d;
-  --color-navy-void: #06080d;
-  --color-navy-base: #0b0e17;
-  --color-navy-surface: #111622;
-  --color-navy-elevated: #171e2d;
-  --color-border-subtle: rgba(255, 255, 255, 0.08);
-  --color-border-hairline: rgba(255, 255, 255, 0.12);
-  --color-border-active: rgba(197, 160, 89, 0.45);
+  /* --- Neutral Light Surfaces --- */
+  --color-ivory-light: #FAFAFA;
+  --color-ivory-base: #F5F7FA;
+  --color-ivory-surface: #EFF3F7;
+  --color-ivory-border: rgba(18, 21, 27, 0.08);
+  --color-ivory-text: #1E293B;
+  --color-ivory-text-muted: #64748B;
 
-  /* --- Color Palette: Golden Precision Industrial Luxury Accents --- */
-  --color-gold-champagne: #f4e7bd;
-  --color-gold-primary: #c5a059;
-  --color-gold-bright: #d4af37;
-  --color-gold-hover: #b28d46;
-  --color-gold-muted: #8c733e;
-  --color-gold-dark: #5a4822;
-  --color-gold-subtle: rgba(197, 160, 89, 0.12);
-  --color-gold-border: rgba(197, 160, 89, 0.35);
+  /* --- Primary Dark Contrast for Section Variety --- */
+  --color-navy-void: #0F172A;
+  --color-navy-base: #1E293B;
+  --color-navy-surface: #334155;
+  --color-navy-elevated: #475569;
 
-  /* Amber alias mapped to Golden Precision for backward compatibility */
-  --color-amber-primary: #c5a059;
-  --color-amber-hover: #b28d46;
-  --color-amber-subtle: rgba(197, 160, 89, 0.12);
+  /* --- Gold / Brand Accents (Retained) --- */
+  --color-gold-primary: #C5A059;
+  --color-gold-champagne: #F4E7BD;
+  --color-gold-bright: #D4AF37;
+  --color-gold-hover: #B28D46;
+  --color-gold-muted: #8C733E;
+  --color-gold-subtle: rgba(197, 160, 89, 0.15);
+  --color-gold-border: rgba(197, 160, 89, 0.30);
 
-  /* --- Color Palette: Warm Ivory & Neutral Light Contrast --- */
-  --color-ivory-light: #fdfcf7;
-  --color-ivory-base: #f7f5ee;
-  --color-ivory-surface: #efece2;
-  --color-ivory-border: rgba(18, 21, 27, 0.09);
-  --color-text-dark: #0e121a;
-  --color-text-dark-muted: #4a5260;
+  /* --- Neutral Text Hierarchy --- */
+  --color-text-primary: #1E293B;
+  --color-text-secondary: #64748B;
+  --color-text-muted: #94A3B8;
 
-  /* --- Color Palette: Neutral & Typography --- */
-  --color-text-primary: #f8fafc;
-  --color-text-secondary: #cbd5e1;
-  --color-text-muted: #8e95a5;
-  --color-neutral-light: #f7f5ee;
-  --color-text-inverse: #0e121a;
+  /* --- Border & Divider Tokens --- */
+  --color-border-subtle: rgba(100, 116, 123, 0.15);
+  --color-border-medium: rgba(100, 116, 123, 0.25);
+  --color-border-firm: rgba(197, 160, 89, 0.40);
 
   /* --- Telemetry Accents --- */
-  --color-cyan-telemetry: #06b6d4;
-  --color-success-green: #10b981;
-  --color-error-red: #ef4444;
+  --color-cyan-telemetry: #06B6D4;
+  --color-success-green: #10B981;
+  --color-error-red: #EF4444;
 
   /* --- Spacing: 8px Spatial Grid --- */
   --space-1: 4px;
@@ -72,38 +65,46 @@
   --container-default: 1280px;
   --container-prose: 740px;
   --container-narrow: 580px;
-  --gutter-mobile: 16px;
+  --gutter-mobile: 20px;
   --gutter-tablet: 32px;
   --gutter-desktop: 48px;
 
   /* --- Radii: Mechanical Precision --- */
   --radius-none: 0px;
-  --radius-sm: 3px;
+  --radius-sm: 4px;
   --radius-md: 6px;
-  --radius-lg: 10px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
 
-  /* --- Elevations & Shadows --- */
-  --shadow-industrial-sm: 0 2px 4px rgba(0, 0, 0, 0.4);
-  --shadow-industrial-md: 0 6px 18px rgba(0, 0, 0, 0.6),
-    0 0 0 1px rgba(255, 255, 255, 0.06);
-  --shadow-industrial-lg: 0 16px 36px rgba(0, 0, 0, 0.75),
-    0 0 0 1px rgba(255, 255, 255, 0.08);
-  --shadow-amber-glow: 0 0 20px rgba(197, 160, 89, 0.25);
-  --shadow-gold-glow: 0 0 24px rgba(197, 160, 89, 0.22);
-  --shadow-gold-glow-lg: 0 0 40px rgba(197, 160, 89, 0.30);
-  --shadow-ivory-elevated: 0 10px 30px -5px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(18, 21, 27, 0.06);
+  /* --- Elevations & Shadows (Lighter) --- */
+  --shadow-industrial-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-industrial-md: 0 4px 12px rgba(0, 0, 0, 0.1),
+    0 0 0 1px rgba(255, 255, 255, 0.8);
+  --shadow-industrial-lg: 0 12px 24px rgba(0, 0, 0, 0.15),
+    0 0 0 1px rgba(255, 255, 255, 0.6);
+  --shadow-gold-glow: 0 0 15px rgba(197, 160, 89, 0.15);
+  --shadow-gold-glow-lg: 0 0 30px rgba(197, 160, 89, 0.20);
+  --shadow-ivory-elevated: 0 4px 14px -2px rgba(0, 0, 0, 0.08),
+    0 0 0 1px rgba(18, 21, 27, 0.04);
 
   /* --- Motion Tokens --- */
   --ease-industrial: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-editorial: cubic-bezier(0.25, 1, 0.5, 1);
   --duration-fast: 150ms;
   --duration-standard: 280ms;
-  --duration-deliberate: 450ms;
-  --duration-cinematic: 700ms;
+  --duration-deliberate: 400ms;
+  --duration-cinematic: 500ms;
 
   /* --- Header Heights --- */
-  --header-height-mobile: 68px;
-  --header-height-desktop: 80px;
+  --header-height-mobile: 72px;
+  --header-height-desktop: 88px;
+}
+
+/* Light mode default design system */
+html {
+  color-scheme: light;
+  /* Prevent FoWT - keep light mode during load */
+  background-color: var(--color-ivory-light);
 }
 
 /* ============================================================
@@ -113,31 +114,30 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    color-scheme: dark;
     font-size: 16px;
     text-size-adjust: 100%;
     -webkit-text-size-adjust: 100%;
   }
 
   body {
-    background-color: var(--color-navy-void);
-    color: var(--color-text-secondary);
+    background-color: var(--color-ivory-light);
+    color: var(--color-text-primary);
     font-family: var(--font-inter), system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     overflow-x: hidden;
-    line-height: 1.55;
+    line-height: 1.6;
   }
 
-  /* Text selection: amber on navy-void (WCAG AAA 9.2:1) */
+  /* Text selection: gold on ivory (WCAG AA 3.75:1) */
   ::selection {
-    background-color: var(--color-amber-primary);
-    color: var(--color-navy-void);
+    background-color: var(--color-gold-primary);
+    color: var(--color-ivory-light);
   }
 
-  /* Accessible keyboard focus: amber 2px outline with offset */
+  /* Accessible keyboard focus: gold 2px outline with offset */
   :focus-visible {
-    outline: 2px solid var(--color-amber-primary);
+    outline: 2px solid var(--color-gold-primary);
     outline-offset: 2px;
     border-radius: var(--radius-sm);
   }
@@ -147,28 +147,35 @@
     outline: none;
   }
 
-  /* Headings: Syne display font, tight tracking */
+  /* Headings: Inter display, tight tracking — bold weights confidently */
   h1,
   h2,
   h3,
   h4 {
-    font-family: var(--font-syne), sans-serif;
+    font-family: var(--font-inter), system-ui, sans-serif;
     color: var(--color-text-primary);
     line-height: 1.15;
     letter-spacing: -0.02em;
+    font-weight: 700;
   }
 
   h5,
   h6 {
-    font-family: var(--font-inter), sans-serif;
+    font-family: var(--font-inter), system-ui, sans-serif;
     color: var(--color-text-primary);
     line-height: 1.35;
+    font-weight: 600;
   }
 
-  /* Anchors: inherit context color, amber on hover */
+  /* Anchors: inherit context color, gold on hover */
   a {
-    color: inherit;
+    color: var(--color-text-primary);
     text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  a:hover {
+    color: var(--color-gold-primary);
   }
 
   /* Horizontal rules: subtle border token */
@@ -198,6 +205,7 @@
   /* Buttons: remove browser default appearance */
   button {
     cursor: pointer;
+    transition: all 0.2s ease;
   }
 
   /* List resets for nav and utility lists */
@@ -215,37 +223,137 @@
 
 @layer components {
 
-  /* Technical kicker label (monospace, uppercase, amber) */
+  /* Kicker label (monospace, uppercase, gold) */
   .kicker {
     font-family: var(--font-jetbrains), monospace;
     font-size: 0.75rem;
-    font-weight: 700;
+    font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.08em;
-    color: var(--color-amber-primary);
+    color: var(--color-gold-primary);
   }
 
-  /* Data metric numeral (JetBrains Mono, large amber) */
-  .metric-numeral {
+  /* Service category badge */
+  .service-badge {
     font-family: var(--font-jetbrains), monospace;
-    font-size: 3.25rem;
+    font-size: 0.65rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 2px 8px;
+    border-radius: var(--radius-sm);
+  }
+
+  /* Data metric numeral (Inter, large) */
+  .metric-numeral {
+    font-family: var(--font-inter), sans-serif;
+    font-size: 2.75rem;
     font-weight: 700;
     line-height: 1;
     letter-spacing: -0.03em;
-    color: var(--color-amber-primary);
+    color: var(--color-text-primary);
   }
 
-  /* Industrial grid overlay (hero sections) */
-  .grid-overlay {
-    background-image: radial-gradient(circle at 1px 1px,
-        rgba(255, 255, 255, 0.06) 1px,
-        transparent 0);
-    background-size: 32px 32px;
-  }
-
-  /* Section separator line */
+  /* Section rule / separator */
   .section-rule {
     border-top: 1px solid var(--color-border-subtle);
+  }
+
+  /* Section divider with gold accent */
+  .section-divider {
+    height: 1px;
+    background: linear-gradient(90deg, var(--color-gold-subtle) 0%, var(--color-gold-primary) 50%, var(--color-gold-subtle) 100%);
+    margin: var(--space-12) 0;
+  }
+
+  /* Gold accent bar on card top */
+  .card-gold-top-active {
+    position: relative;
+  }
+
+  .card-gold-top-active::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--color-gold-primary) 0%, var(--color-gold-champagne) 50%, var(--color-gold-muted) 100%);
+    border-radius: var(--radius-md) var(--radius-md) 0 0;
+    opacity: 0.7;
+  }
+
+  /* Pulsating availability indicator */
+  .status-online {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .status-online::before {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--color-success-green);
+    animation: ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+    opacity: 0.75;
+  }
+
+  /* Scroll Reveal Utilities */
+  .reveal-base {
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity var(--duration-deliberate) var(--ease-industrial),
+      transform var(--duration-deliberate) var(--ease-industrial);
+    will-change: opacity, transform;
+  }
+
+  .reveal-visible {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+  }
+
+  /* Engineering Photo Frame & Restrained Hover Zoom */
+  .photo-frame {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--color-ivory-surface);
+    border: 1px solid var(--color-border-subtle);
+  }
+
+  .photo-frame img {
+    transition: transform var(--duration-standard) var(--ease-industrial);
+  }
+
+  .photo-frame:hover img {
+    transform: scale(1.025);
+  }
+
+  /* Reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+
+    .reveal-base {
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
+    }
+
+    .photo-frame img,
+    .photo-frame:hover img {
+      transform: none !important;
+      transition: none !important;
+    }
   }
 }
 
@@ -255,7 +363,7 @@
 
 @layer utilities {
 
-  /* Container with responsive gutters matching design system */
+  /* Container with responsive gutters matching new design system */
   .container-responsive {
     width: 100%;
     margin-inline: auto;
@@ -275,33 +383,17 @@
     }
   }
 
-  /* Text gradient: amber fade for display headings */
-  .text-gradient-amber {
-    background: linear-gradient(135deg, #f4e7bd 0%, #c5a059 50%, #8c733e 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-
-  /* Golden Precision Luxury Text Gradient */
+  /* Text gradient: gold fade for display headings */
   .text-gradient-gold {
-    background: linear-gradient(135deg, #f4e7bd 0%, #d4af37 35%, #c5a059 70%, #9c7c38 100%);
+    background: linear-gradient(135deg, var(--color-gold-champagne) 0%, var(--color-gold-bright) 35%, var(--color-gold-primary) 70%, var(--color-gold-muted) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
-  /* Champagne text gradient for subtle secondary highlights */
-  .text-gradient-champagne {
-    background: linear-gradient(135deg, #ffffff 0%, #f4e7bd 50%, #c5a059 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-
-  /* Architectural Ivory Text Gradient */
+  /* Ivory gradient for secondary highlights */
   .text-gradient-ivory {
-    background: linear-gradient(135deg, #0e121a 0%, #2b3240 60%, #4a5260 100%);
+    background: linear-gradient(135deg, var(--color-ivory-text) 0%, var(--color-ivory-text-muted) 60%, var(--color-text-secondary) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -309,216 +401,161 @@
 
   /* Cyan telemetry text gradient */
   .text-gradient-cyan {
-    background: linear-gradient(135deg, #06b6d4 0%, #22d3ee 100%);
+    background: linear-gradient(135deg, var(--color-cyan-telemetry) 0%, #22D3EE 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
-  /* Precision Metallic Gold Datum Line / Hairline Divider */
-  .gold-hairline {
-    height: 1px;
+  /* Primary gold button gradient */
+  .btn-gold-primary {
+    background: linear-gradient(135deg, var(--color-gold-primary) 0%, var(--color-gold-hover) 100%);
+    color: var(--color-ivory-light);
+  }
+
+  .btn-gold-primary:hover {
+    background: linear-gradient(135deg, var(--color-gold-hover) 0%, var(--color-gold-muted) 100%);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-gold-glow);
+  }
+
+  /* Primary secondary button */
+  .btn-primary-ivory {
+    background: var(--color-ivory-light);
+    color: var(--color-text-primary);
+    border: 1px solid var(--color-border-subtle);
+  }
+
+  .btn-primary-ivory:hover {
+    background: var(--color-ivory-base);
+    border-color: var(--color-border-medium);
+  }
+
+  /* Navigation link states */
+  .nav-link {
+    color: var(--color-text-primary);
+    font-weight: 500;
+    position: relative;
+  }
+
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--color-gold-primary);
+    transition: width var(--duration-fast) var(--ease-industrial);
+  }
+
+  .nav-link:hover::after {
     width: 100%;
-    background: linear-gradient(90deg, rgba(197, 160, 89, 0) 0%, rgba(197, 160, 89, 0.45) 30%, rgba(244, 231, 189, 0.75) 50%, rgba(197, 160, 89, 0.45) 70%, rgba(197, 160, 89, 0) 100%);
   }
 
-  /* Edge-anchored gold datum line */
-  .gold-datum-left {
-    height: 1px;
-    width: 100%;
-    background: linear-gradient(90deg, rgba(244, 231, 189, 0.8) 0%, rgba(197, 160, 89, 0.5) 40%, rgba(197, 160, 89, 0) 100%);
+  /* Section heading */
+  .section-heading {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-6);
+    letter-spacing: -0.02em;
   }
 
-  /* Industrial card hover lift */
-  .card-hover {
-    transition: transform var(--duration-standard) var(--ease-industrial),
-      border-color var(--duration-standard) var(--ease-industrial),
-      box-shadow var(--duration-standard) var(--ease-industrial);
+  /* Subheading */
+  .subheading {
+    font-size: clamp(1rem, 3vw, 1.25rem);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-10);
   }
 
-  .card-hover:hover {
-    transform: translateY(-4px);
+  /* Hero primary CTA */
+  .hero-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-5);
+    background: var(--color-gold-primary);
+    color: var(--color-ivory-light);
+    font-family: var(--font-inter), sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-radius: var(--radius-md);
+    transition: all 0.2s ease;
+  }
+
+  .hero-cta:hover {
+    background: var(--color-gold-hover);
+    transform: translateY(-1px);
+  }
+
+  /* Service card */
+  .service-card {
+    padding: var(--space-6);
+    background: var(--color-ivory-light);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-lg);
+    transition: all 0.2s ease;
+  }
+
+  .service-card:hover {
+    border-color: var(--color-gold-primary);
+    transform: translateY(-2px);
     box-shadow: var(--shadow-industrial-md);
   }
 
-  /* Luxury Gold card hover lift */
-  .card-hover-gold {
-    transition: transform var(--duration-standard) var(--ease-industrial),
-      border-color var(--duration-standard) var(--ease-industrial),
-      box-shadow var(--duration-standard) var(--ease-industrial);
+  /* Feature icon box */
+  .feature-box {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-4) var(--space-5);
+    background: var(--color-ivory-base);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border-subtle);
   }
 
-  .card-hover-gold:hover {
-    transform: translateY(-4px);
-    border-color: rgba(197, 160, 89, 0.45);
-    box-shadow: 0 12px 30px -8px rgba(0, 0, 0, 0.8), 0 0 20px rgba(197, 160, 89, 0.18);
+  /* Navigation mobile overlay */
+  .mobile-nav-overlay {
+    position: fixed;
+    inset: 0;
+    background: var(--color-ivory-light);
+    z-index: 50;
+    transform: translateX(100%);
+    transition: transform var(--duration-standard) var(--ease-industrial);
   }
 
-  /* Top amber/gold accent border on card hover */
-  .card-amber-top,
-  .card-gold-top {
-    position: relative;
+  .mobile-nav-overlay.open {
+    transform: translateX(0);
   }
 
-  .card-amber-top::before,
-  .card-gold-top::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 2px;
-    background: linear-gradient(90deg, #c5a059 0%, #f4e7bd 50%, #9c7c38 100%);
-    border-radius: var(--radius-md) var(--radius-md) 0 0;
-    opacity: 0;
-    transition: opacity var(--duration-standard) var(--ease-industrial);
-  }
-
-  .card-amber-top:hover::before,
-  .card-gold-top:hover::before {
-    opacity: 1;
-  }
-
-  /* Permanent subtle gold top accent for flagship cards */
-  .card-gold-top-active {
-    position: relative;
-  }
-
-  .card-gold-top-active::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 2px;
-    background: linear-gradient(90deg, #c5a059 0%, #f4e7bd 50%, #9c7c38 100%);
-    border-radius: var(--radius-md) var(--radius-md) 0 0;
-    opacity: 0.85;
-  }
-
-  /* Pulsating availability indicator */
-  .status-online {
-    position: relative;
-    display: inline-flex;
+  /* Theme toggle button */
+  .theme-toggle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50;
+    border: 1px solid var(--color-border-subtle);
+    background: var(--color-ivory-light);
+    color: var(--color-text-primary);
+    display: flex;
     align-items: center;
     justify-content: center;
+    transition: all 0.2s ease;
   }
 
-  .status-online::before {
-    content: "";
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    border-radius: 50%;
-    background: var(--color-success-green);
-    animation: ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
-    opacity: 0.75;
+  .theme-toggle:hover {
+    background: var(--color-ivory-base);
+    border-color: var(--color-border-medium);
   }
 
-  /* Backdrop blur for sticky navigation */
-  .nav-backdrop {
-    background-color: rgba(5, 8, 20, 0.92);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-  }
-
-  /* Scroll Reveal Utilities */
-  .reveal-base {
-    opacity: 0;
-    transform: translateY(14px);
-    transition: opacity var(--duration-deliberate) var(--ease-industrial),
-                transform var(--duration-deliberate) var(--ease-industrial);
-    will-change: opacity, transform;
-  }
-
-  .reveal-visible {
-    opacity: 1 !important;
-    transform: translateY(0) !important;
-  }
-
-  /* Engineering Photo Frame & Restrained Hover Zoom */
-  .photo-frame {
-    position: relative;
-    overflow: hidden;
-    background-color: var(--color-navy-surface);
-  }
-
-  .photo-frame img {
-    transition: transform var(--duration-deliberate) var(--ease-industrial);
-  }
-
-  .photo-frame:hover img {
-    transform: scale(1.035);
-  }
-
-  /* Precision HUD Corner Brackets */
-  .hud-bracket-tl {
-    position: absolute;
-    top: -1px;
-    left: -1px;
-    width: 8px;
-    height: 8px;
-    border-top: 2px solid var(--color-amber-primary);
-    border-left: 2px solid var(--color-amber-primary);
-    pointer-events: none;
-  }
-  .hud-bracket-tr {
-    position: absolute;
-    top: -1px;
-    right: -1px;
-    width: 8px;
-    height: 8px;
-    border-top: 2px solid var(--color-amber-primary);
-    border-right: 2px solid var(--color-amber-primary);
-    pointer-events: none;
-  }
-  .hud-bracket-bl {
-    position: absolute;
-    bottom: -1px;
-    left: -1px;
-    width: 8px;
-    height: 8px;
-    border-bottom: 2px solid var(--color-amber-primary);
-    border-left: 2px solid var(--color-amber-primary);
-    pointer-events: none;
-  }
-  .hud-bracket-br {
-    position: absolute;
-    bottom: -1px;
-    right: -1px;
-    width: 8px;
-    height: 8px;
-    border-bottom: 2px solid var(--color-amber-primary);
-    border-right: 2px solid var(--color-amber-primary);
-    pointer-events: none;
-  }
-}
-
-/* ============================================================
-   ACCESSIBILITY — Reduced-motion enforcement (DESIGN_SYSTEM.md §6.3)
-   Must override ALL animations when user requests reduced motion.
-   ============================================================ */
-
-@media (prefers-reduced-motion: reduce) {
-
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
-
-  .reveal-base {
-    opacity: 1 !important;
-    transform: none !important;
-    transition: none !important;
-  }
-
-  .photo-frame img,
-  .photo-frame:hover img {
-    transform: none !important;
-    transition: none !important;
+  /* Sticky header */
+  .sticky-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--color-ivory-light);
+    border-bottom: 1px solid var(--color-border-subtle);
   }
 }

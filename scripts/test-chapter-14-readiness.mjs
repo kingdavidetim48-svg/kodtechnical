@@ -76,9 +76,10 @@ function runCodeAudits() {
   assert(!routeSource.toLowerCase().includes("resend"), "1.03 — src/app/api/rfq/route.ts has zero Resend references");
 
   // 1.04: Default Formspree endpoint is configured to official form
+  // Updated Chapter 16: endpoint migrated from mnpaljrr → moedwrob (notification: aetim8273@gmail.com)
   assert(
-    senderSource.includes('https://formspree.io/f/mnpaljrr'),
-    "1.04 — Formspree endpoint defaults to https://formspree.io/f/mnpaljrr"
+    senderSource.includes('https://formspree.io/f/moedwrob'),
+    "1.04 — Formspree endpoint defaults to https://formspree.io/f/moedwrob"
   );
 
   // 1.05: FORMSPREE_ENDPOINT environment variable support

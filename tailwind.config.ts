@@ -10,26 +10,12 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        navy: {
-          void: "#06080D",
-          base: "#0B0E17",
-          surface: "#111622",
-          elevated: "#171E2D",
-        },
-        charcoal: {
-          void: "#06080D",
-          base: "#0B0E17",
-          surface: "#111622",
-          elevated: "#171E2D",
-          border: "rgba(255, 255, 255, 0.08)",
-        },
         ivory: {
-          light: "#FDFCF7",
-          base: "#F7F5EE",
-          surface: "#EFECE2",
-          border: "rgba(18, 21, 27, 0.09)",
-          dark: "#0E121A",
-          muted: "#4A5260",
+          light: "#FAFAFA",
+          base: "#F5F7FA",
+          surface: "#EFF3F7",
+          dark: "#1E293B",
+          muted: "#64748B",
         },
         gold: {
           champagne: "#F4E7BD",
@@ -37,15 +23,13 @@ const config: Config = {
           bright: "#D4AF37",
           hover: "#B28D46",
           muted: "#8C733E",
-          dark: "#5A4822",
-          subtle: "rgba(197, 160, 89, 0.12)",
-          glow: "rgba(197, 160, 89, 0.25)",
+          subtle: "rgba(197, 160, 89, 0.15)",
+          border: "rgba(197, 160, 89, 0.40)",
         },
         amber: {
-          primary: "#C5A059", // Upgraded to Golden Precision tone for system harmony
+          primary: "#C5A059",
           hover: "#B28D46",
-          subtle: "rgba(197, 160, 89, 0.12)",
-          raw: "#F59E0B",
+          subtle: "rgba(197, 160, 89, 0.15)",
         },
         telemetry: {
           cyan: "#06B6D4",
@@ -53,24 +37,23 @@ const config: Config = {
           red: "#EF4444",
         },
         industrial: {
-          white: "#F8FAFC",
+          white: "#FAFAFA",
           platinum: "#CBD5E1",
           silver: "#94A3B8",
-          dark: "#0F172A",
+          dark: "#1E293B",
         },
         border: {
-          subtle: "rgba(255, 255, 255, 0.08)",
+          subtle: "rgba(100, 116, 123, 0.15)",
+          medium: "rgba(100, 116, 123, 0.25)",
           active: "rgba(197, 160, 89, 0.50)",
-          gold: "rgba(197, 160, 89, 0.35)",
         },
       },
       fontFamily: {
-        display: ["var(--font-syne)", "sans-serif"],
+        display: ["var(--font-inter)", "sans-serif"],
         body: ["var(--font-inter)", "sans-serif"],
         mono: ["var(--font-jetbrains)", "monospace"],
       },
       fontSize: {
-        // Design system typography scale
         "display-1": ["4rem", { lineHeight: "1.08", letterSpacing: "-0.025em" }],
         "display-1-mobile": ["2.5rem", { lineHeight: "1.08", letterSpacing: "-0.025em" }],
         "heading-1": ["3rem", { lineHeight: "1.15", letterSpacing: "-0.020em" }],
@@ -83,7 +66,6 @@ const config: Config = {
         "metric": ["3.25rem", { lineHeight: "1.00", letterSpacing: "-0.030em" }],
       },
       spacing: {
-        // Design system 8px base spatial grid
         "1": "4px",
         "2": "8px",
         "3": "12px",
@@ -94,39 +76,36 @@ const config: Config = {
         "10": "40px",
         "11": "44px",
         "12": "48px",
-        "13": "52px",  // Button lg height
+        "13": "52px",
         "14": "56px",
         "16": "64px",
-        "18": "72px",  // Header height desktop
+        "18": "72px",
         "20": "80px",
         "24": "96px",
         "28": "112px",
         "32": "128px",
       },
       height: {
-        "13": "52px",  // Button lg height
-        "18": "72px",  // Header mobile/tablet height
-        "20": "80px",  // Header desktop height
+        "13": "52px",
+        "18": "72px",
+        "20": "80px",
       },
       borderRadius: {
         none: "0px",
-        sm: "3px",
+        sm: "4px",
         DEFAULT: "6px",
         md: "6px",
-        lg: "10px",
-        // Pill / bubble radii (>12px) explicitly prohibited per design system
-        // except for circular indicators and compact badges
+        lg: "8px",
+        xl: "12px",
       },
       boxShadow: {
-        "industrial-sm": "0 2px 4px rgba(0, 0, 0, 0.4)",
-        "industrial-md":
-          "0 6px 18px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.06)",
-        "industrial-lg":
-          "0 16px 36px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(255, 255, 255, 0.08)",
-        "amber-glow": "0 0 20px rgba(197, 160, 89, 0.25)",
-        "gold-glow": "0 0 24px rgba(197, 160, 89, 0.22)",
-        "gold-glow-lg": "0 0 40px rgba(197, 160, 89, 0.30)",
-        "ivory-elevated": "0 10px 30px -5px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(18, 21, 27, 0.06)",
+        "industrial-sm": "0 1px 2px rgba(0, 0, 0, 0.05)",
+        "industrial-md": "0 4px 12px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(255, 255, 255, 0.8)",
+        "industrial-lg": "0 12px 24px rgba(0, 0, 0, 0.15), 0 0 0 1px rgba(255, 255, 255, 0.6)",
+        "amber-glow": "0 0 15px rgba(197, 160, 89, 0.15)",
+        "gold-glow": "0 0 15px rgba(197, 160, 89, 0.15)",
+        "gold-glow-lg": "0 0 30px rgba(197, 160, 89, 0.20)",
+        "ivory-elevated": "0 4px 14px -2px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(18, 21, 27, 0.04)",
       },
       maxWidth: {
         "7xl": "1280px",
@@ -134,7 +113,6 @@ const config: Config = {
         xl: "580px",
       },
       screens: {
-        // Design system breakpoints
         sm: "640px",
         md: "768px",
         lg: "1024px",
@@ -145,15 +123,14 @@ const config: Config = {
         industrial: "cubic-bezier(0.16, 1, 0.3, 1)",
       },
       transitionDuration: {
-        // Design system motion tokens
         "150": "150ms",
         "280": "280ms",
-        "450": "450ms",
-        "700": "700ms",
+        "400": "400ms",
+        "500": "500ms",
       },
       animation: {
         "ping-slow": "ping 2s cubic-bezier(0, 0, 0.2, 1) infinite",
-        "fade-in": "fadeIn 280ms cubic-bezier(0.16, 1, 0.3, 1) forwards",
+        "fade-in": "fadeIn 400ms cubic-bezier(0.16, 1, 0.3, 1) forwards",
         "slide-down": "slideDown 280ms cubic-bezier(0.16, 1, 0.3, 1) forwards",
         "telemetry-pulse": "telemetryPulse 3s ease-in-out infinite",
       },

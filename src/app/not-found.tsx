@@ -20,19 +20,19 @@ export default function NotFound() {
         <div className="flex flex-col items-center text-center gap-8">
           {/* 404 telemetry display */}
           <div className="flex flex-col items-center gap-2">
-            <span className="font-mono text-[6rem] font-bold text-amber-primary leading-none tracking-tighter select-none">
+            <span className="font-mono text-[6rem] font-bold text-[#C5A059] leading-none tracking-tighter select-none">
               404
             </span>
-            <span className="font-mono text-xs font-bold uppercase tracking-widest text-industrial-silver">
+            <span className="font-mono text-xs font-bold uppercase tracking-widest text-[#94A3B8]">
               [// PAGE_NOT_FOUND — STATUS: 404]
             </span>
           </div>
 
           <div className="flex flex-col gap-3">
-            <h1 className="font-display text-2xl sm:text-3xl font-bold text-industrial-white">
+            <h1 className="font-display text-2xl sm:text-3xl font-extrabold text-[#1E293B]">
               This route does not exist
             </h1>
-            <p className="text-sm text-industrial-platinum leading-relaxed max-w-md">
+            <p className="text-sm text-[#64748B] leading-relaxed max-w-md">
               The page you requested could not be located. Return to the
               homepage or navigate to one of our service areas.
             </p>
@@ -56,4 +56,3 @@ export default function NotFound() {
     </main>
   );
 }
-

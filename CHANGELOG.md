@@ -1,6 +1,30 @@
 # Changelog — KOD Technical Services Website Rebuild
 
-All notable changes across the 15 execution chapters will be documented in this file.
+All notable changes across the 16 execution chapters will be documented in this file.
+
+---
+
+## [Chapter 16: Formspree Endpoint Migration] — 2026-11-19
+
+### Changed
+- **Formspree Endpoint Migrated**: Updated default and configuration endpoint from legacy `https://formspree.io/f/mnpaljrr` to new form `https://formspree.io/f/moedwrob`.
+- **Notification Inbox Re-routed**: Configured destination inbox updated in documentation and comments from legacy `info@kodtechnical.com` to `aetim8273@gmail.com` (managed via Formspree dashboard).
+- `src/lib/email/sender.ts`: Updated default fallback endpoint in `getFormspreeEndpoint()` and documentation headers.
+- `.env.local`: Updated `FORMSPREE_ENDPOINT=https://formspree.io/f/moedwrob` while keeping `RFQ_MOCK_DELIVERY=true`.
+- `.env.example`: Updated reference `FORMSPREE_ENDPOINT` value and documentation comments.
+- `CLIENT_HANDOVER.md`: Updated Formspree endpoint and inbox references in Sections 5.2, 7, and Item 5 handover instructions.
+- `scripts/test-chapter-14-readiness.mjs`: Updated test assertion 1.04 to validate new endpoint `moedwrob`.
+
+### Preserved
+- All RFQ security, rate limiting (5 req / 10 min), honeypot, speed trap (<800ms), 64KB payload ceiling, 60s duplicate prevention, and timeout handling (10s) preserved without regression.
+- Safe mock mode (`RFQ_MOCK_DELIVERY=true`) strictly maintained.
+- Zero Resend dependencies or third-party email providers introduced.
+
+### Quality Verification
+- `npm run type-check` → Exit 0
+- `npm run lint` → Exit 0
+- `npm run build` → Exit 0 (24 static pages generated)
+- RFQ Test Suites: 110/110 assertions passed across `test-rfq-api.mjs`, `test-ch13-formspree.mjs`, and `test-chapter-14-readiness.mjs`.
 
 ---
 

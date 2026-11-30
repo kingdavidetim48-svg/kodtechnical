@@ -78,13 +78,13 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
   ).slice(0, 3);
 
   const categoryIcons = {
-    "Rotating Machinery": <Cog className="w-4 h-4 text-telemetry-cyan" aria-hidden="true" />,
+    "Rotating Machinery": <Cog className="w-4 h-4 text-[#64748B]" aria-hidden="true" />,
     "Precision Maintenance": <Wrench className="w-4 h-4 text-[#C5A059]" aria-hidden="true" />,
-    "Industrial Supply": <Boxes className="w-4 h-4 text-industrial-silver" aria-hidden="true" />,
+    "Industrial Supply": <Boxes className="w-4 h-4 text-[#94A3B8]" aria-hidden="true" />,
   };
 
   return (
-    <div className="flex flex-col bg-[#06080D]">
+    <div className="flex flex-col bg-[#FAFAFA]">
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "/" },
@@ -100,31 +100,31 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
       />
 
       {/* ── BREADCRUMB & HEADER SECTION ── */}
-      <section className="relative py-16 sm:py-24 bg-[#0B0E17] border-b border-white/[0.08] overflow-hidden">
+      <section className="relative py-16 sm:py-24 bg-[#FAFAFA] border-b border-[#EFF3F7] overflow-hidden">
         <div
-          className="absolute inset-0 opacity-[0.035] pointer-events-none select-none"
+          className="absolute inset-0 opacity-[0.025] pointer-events-none select-none"
           aria-hidden="true"
           style={{
             backgroundImage:
-              "radial-gradient(circle at 1px 1px, rgba(255,255,255,0.7) 1px, transparent 0)",
+              "radial-gradient(circle at 1px 1px, rgba(100,116,123,0.2) 1px, transparent 0)",
             backgroundSize: "32px 32px",
           }}
         />
-        <div className="absolute top-0 inset-x-0 gold-hairline opacity-60" aria-hidden="true" />
+        <div className="absolute top-0 inset-x-0 gold-hairline opacity-40" aria-hidden="true" />
 
         <Container size="default">
           <div className="flex flex-col gap-6 max-w-4xl">
             {/* Back to Services Directory */}
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-industrial-silver hover:text-[#C5A059] transition-colors w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] rounded-sm"
+              className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#94A3B8] hover:text-[#C5A059] transition-colors w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] rounded-sm"
             >
               <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
               <span>Back to All 11 Services</span>
             </Link>
 
             <div className="flex flex-wrap items-center gap-3">
-              <span className="font-mono text-xs font-bold text-[#F4E7BD] bg-[#C5A059]/15 border border-[#C5A059]/35 px-2.5 py-1 rounded-sm">
+              <span className="font-mono text-xs font-bold text-[#C5A059] bg-[#C5A059]/15 border border-[#C5A059]/30 px-2.5 py-1 rounded-sm">
                 DISCIPLINE {"//"}&nbsp;{service.id}
               </span>
               <div className="flex items-center gap-1.5">
@@ -143,11 +143,11 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               </div>
             </div>
 
-            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-industrial-white tracking-tight leading-tight">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1E293B] tracking-tight leading-tight">
               {service.title}
             </h1>
 
-            <p className="text-base sm:text-lg text-industrial-platinum/90 leading-relaxed max-w-3xl">
+            <p className="text-base sm:text-lg text-[#64748B] leading-relaxed max-w-3xl">
               {service.summary}
             </p>
           </div>
@@ -155,35 +155,35 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
       </section>
 
       {/* ── MAIN CONTENT & SIDEBAR ── */}
-      <section className="py-20 sm:py-28 bg-[#06080D]">
+      <section className="py-20 sm:py-28 bg-[#FAFAFA]">
         <Container size="default">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14">
             {/* Left 8 Columns: Comprehensive Technical Breakdown */}
             <div className="lg:col-span-8 flex flex-col gap-12">
               {/* Detailed Service Overview */}
               <div className="flex flex-col gap-4">
-                <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#C5A059] flex items-center gap-2">
+                <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#8C733E] flex items-center gap-2">
                   <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                   SERVICE OVERVIEW
                 </span>
-                <h2 className="font-display text-2xl sm:text-3xl font-bold text-industrial-white">
+                <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#1E293B]">
                   Technical Scope &amp; Purpose
                 </h2>
-                <p className="text-sm sm:text-base text-industrial-platinum/90 leading-relaxed">
+                <p className="text-sm sm:text-base text-[#64748B] leading-relaxed">
                   {service.scope}
                 </p>
               </div>
 
               {/* What the Service Involves */}
-              <div className="p-7 sm:p-9 rounded-sm bg-[#111622] border border-white/[0.08] flex flex-col gap-5 card-gold-top shadow-sm">
-                <h3 className="font-display text-xl font-bold text-industrial-white flex items-center gap-2.5">
+              <div className="p-7 sm:p-9 rounded-sm bg-white border border-[#EFF3F7] flex flex-col gap-5 shadow-[0_4px_14px_rgba(30,41,59,0.06)]">
+                <h3 className="font-display text-xl font-extrabold text-[#1E293B] flex items-center gap-2.5">
                   <FileText className="w-5 h-5 text-[#C5A059]" aria-hidden="true" />
                   <span>What This Service Involves</span>
                 </h3>
-                <ul className="flex flex-col gap-3.5 text-sm text-industrial-platinum/90">
+                <ul className="flex flex-col gap-3.5 text-sm text-[#64748B]">
                   {service.involves.map((step, idx) => (
                     <li key={idx} className="flex items-start gap-3.5">
-                      <span className="font-mono text-xs font-bold text-[#C5A059] mt-0.5 shrink-0">
+                      <span className="font-mono text-xs font-bold text-[#8C733E] mt-0.5 shrink-0">
                         {String(idx + 1).padStart(2, "0")}.
                       </span>
                       <span className="leading-relaxed">{step}</span>
@@ -194,18 +194,18 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
 
               {/* Relevant Equipment & Industrial Applications */}
               <div className="flex flex-col gap-4">
-                <span className="font-mono text-xs font-bold uppercase tracking-wider text-telemetry-cyan flex items-center gap-2">
-                  <span className="w-1.5 h-1.5 bg-telemetry-cyan" />
+                <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#C5A059] flex items-center gap-2">
+                  <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                   APPLICATIONS &amp; MACHINERY
                 </span>
-                <h3 className="font-display text-2xl font-bold text-industrial-white">
+                <h3 className="font-display text-2xl font-extrabold text-[#1E293B]">
                   Relevant Equipment &amp; Industrial Systems
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                   {service.equipmentAndApplications.map((item, idx) => (
                     <div
                       key={idx}
-                      className="p-4 rounded-sm bg-[#111622] border border-white/[0.06] text-xs sm:text-sm text-industrial-platinum flex items-start gap-3 font-mono"
+                      className="p-4 rounded-sm bg-white border border-[#EFF3F7] text-xs sm:text-sm text-[#64748B] flex items-start gap-3 font-mono"
                     >
                       <CheckCircle2 className="w-4 h-4 text-[#C5A059] shrink-0 mt-0.5" aria-hidden="true" />
                       <span className="leading-relaxed">{item}</span>
@@ -215,18 +215,18 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               </div>
 
               {/* Typical Customer Requirements for Inquiries */}
-              <div className="p-7 sm:p-8 rounded-sm bg-[#0B0E17] border border-[#C5A059]/30 flex flex-col gap-4">
-                <div className="flex items-center gap-2 text-[#C5A059] font-mono text-xs font-bold uppercase">
+              <div className="p-7 sm:p-8 rounded-sm bg-white border border-[#C5A059]/30 flex flex-col gap-4 shadow-[0_4px_14px_rgba(30,41,59,0.06)]">
+                <div className="flex items-center gap-2 text-[#8C733E] font-mono text-xs font-bold uppercase">
                   <HelpCircle className="w-4 h-4" aria-hidden="true" />
                   <span>RECOMMENDED INQUIRY INFORMATION</span>
                 </div>
-                <h4 className="font-display text-xl font-bold text-industrial-white">
+                <h4 className="font-display text-xl font-extrabold text-[#1E293B]">
                   Typical Requirements to Discuss This Service
                 </h4>
-                <p className="text-xs sm:text-sm text-industrial-silver leading-relaxed">
+                <p className="text-xs sm:text-sm text-[#94A3B8] leading-relaxed">
                   To help our engineers assess your requirements efficiently, having the following information ready is beneficial:
                 </p>
-                <ul className="flex flex-col gap-3 text-xs sm:text-sm text-industrial-platinum/90 font-mono">
+                <ul className="flex flex-col gap-3 text-xs sm:text-sm text-[#64748B] font-mono">
                   {service.customerRequirements.map((req, idx) => (
                     <li key={idx} className="flex items-start gap-3">
                       <span className="w-1.5 h-1.5 rounded-none bg-[#C5A059] mt-2 shrink-0" aria-hidden="true" />
@@ -248,22 +248,22 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
             {/* Right 4 Columns: Sticky Quick Action Card & Related Disciplines */}
             <div className="lg:col-span-4 flex flex-col gap-8">
               {/* Sticky Technical Consultation Card */}
-              <div className="sticky top-28 p-7 rounded-sm bg-[#111622] border border-[#C5A059]/30 shadow-[0_20px_45px_rgba(0,0,0,0.7)] flex flex-col gap-5">
+              <div className="sticky top-28 p-7 rounded-sm bg-white border border-[#C5A059]/30 shadow-[0_8px_24px_rgba(30,41,59,0.06)] flex flex-col gap-5">
                 <span className="hud-bracket-tl" aria-hidden="true" />
                 <span className="hud-bracket-tr" aria-hidden="true" />
                 <span className="hud-bracket-bl" aria-hidden="true" />
                 <span className="hud-bracket-br" aria-hidden="true" />
 
-                <div className="flex items-center justify-between border-b border-white/[0.08] pb-3 text-xs font-mono">
-                  <span className="text-[#C5A059] font-bold">PORT HARCOURT DESK</span>
-                  <span className="text-telemetry-green font-semibold">ONLINE</span>
+                <div className="flex items-center justify-between border-b border-[#EFF3F7] pb-3 text-xs font-mono">
+                  <span className="text-[#8C733E] font-bold">PORT HARCOURT DESK</span>
+                  <span className="text-[#10B981] font-semibold">ONLINE</span>
                 </div>
 
                 <div className="flex flex-col gap-2">
-                  <h3 className="font-display text-lg font-bold text-industrial-white">
+                  <h3 className="font-display text-lg font-extrabold text-[#1E293B]">
                     Request Quotation for This Service
                   </h3>
-                  <p className="text-xs text-industrial-platinum/80 leading-relaxed">
+                  <p className="text-xs text-[#64748B] leading-relaxed">
                     Submit your scope, equipment details, or turnaround schedule to our mechanical engineering team.
                   </p>
                 </div>
@@ -277,7 +277,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
 
                   <a
                     href={`tel:${COMPANY_INFO.primaryPhoneRaw}`}
-                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-sm bg-[#06080D] border border-white/10 hover:border-[#C5A059]/60 text-industrial-white font-mono text-xs font-bold uppercase transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059]"
+                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-sm bg-[#FAFAFA] border border-[#EFF3F7] text-[#1E293B] font-mono text-xs font-bold uppercase transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059]"
                   >
                     <Phone className="w-3.5 h-3.5 text-telemetry-green" aria-hidden="true" />
                     <span>Call Hotline Now</span>
@@ -293,21 +293,21 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                   </a>
                 </div>
 
-                <div className="pt-4 border-t border-white/[0.08] flex flex-col gap-2 text-xs font-mono text-industrial-silver">
+                <div className="pt-4 border-t border-[#EFF3F7] flex flex-col gap-2 text-xs font-mono text-[#94A3B8]">
                   <div className="flex items-center justify-between">
                     <span>DISPATCH REGION:</span>
-                    <span className="text-white font-medium">Rivers State &bull; Niger Delta</span>
+                    <span className="text-[#1E293B] font-medium">Rivers State &bull; Niger Delta</span>
                   </div>
                   <div className="flex items-center justify-between">
                     <span>HOTLINE:</span>
-                    <span className="text-[#C5A059] font-bold">{COMPANY_INFO.primaryPhone}</span>
+                    <span className="text-[#8C733E] font-bold">{COMPANY_INFO.primaryPhone}</span>
                   </div>
                 </div>
               </div>
 
               {/* Related Disciplines */}
-              <div className="p-7 rounded-sm bg-[#0B0E17] border border-white/[0.08] flex flex-col gap-4">
-                <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#C5A059]">
+              <div className="p-7 rounded-sm bg-white border border-[#EFF3F7] flex flex-col gap-4 shadow-[0_4px_14px_rgba(30,41,59,0.06)]">
+                <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#8C733E]">
                   RELATED DISCIPLINES
                 </span>
                 <div className="flex flex-col gap-3">
@@ -315,18 +315,18 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                     <Link
                       key={rel.id}
                       href={`/services/${rel.slug}`}
-                      className="group p-3.5 rounded-sm bg-[#111622] border border-white/[0.06] hover:border-[#C5A059]/60 transition-colors flex flex-col gap-1"
+                      className="group p-3.5 rounded-sm bg-[#FAFAFA] border border-[#EFF3F7] hover:border-[#C5A059]/50 transition-colors flex flex-col gap-1"
                     >
                       <div className="flex items-center justify-between">
-                        <span className="font-mono text-[10px] text-[#C5A059]">
+                        <span className="font-mono text-[10px] text-[#8C733E]">
                           {"//"} {rel.id}
                         </span>
-                        <ArrowUpRight className="w-3.5 h-3.5 text-industrial-silver group-hover:text-[#F4E7BD] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+                        <ArrowUpRight className="w-3.5 h-3.5 text-[#94A3B8] group-hover:text-[#C5A059] group-hover:translate-x-0.5 group-hover:translate-y-0.5 transition-all" />
                       </div>
-                      <span className="text-xs font-bold text-white group-hover:text-[#F4E7BD] transition-colors">
+                      <span className="text-xs font-bold text-[#1E293B] group-hover:text-[#C5A059] transition-colors">
                         {rel.title}
                       </span>
-                      <span className="text-[11px] text-industrial-silver/80 line-clamp-2 mt-0.5">
+                      <span className="text-[11px] text-[#94A3B8]/80 line-clamp-2 mt-0.5">
                         {rel.summary}
                       </span>
                     </Link>

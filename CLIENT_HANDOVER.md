@@ -85,7 +85,7 @@ Each engineering discipline features its own dedicated detail route containing t
 6. **Confirmation Screen:** The client receives an instant visual confirmation modal displaying their unique Reference ID and expected response window (24–48 hours).
 
 ### 5.2 How KOD Technical Services Receives Enquiries
-The quotation dispatch engine uses **Formspree** (configured form endpoint `https://formspree.io/f/mnpaljrr`) to forward structured quotation packages directly to KOD Technical Services' designated corporate inbox (`info@kodtechnical.com`, configured via the Formspree dashboard):
+The quotation dispatch engine uses **Formspree** (configured form endpoint `https://formspree.io/f/moedwrob`) to forward structured quotation packages directly to KOD Technical Services' designated corporate inbox (`aetim8273@gmail.com`, configured via the Formspree dashboard):
 - **Email Subject:** `New KOD Technical Services RFQ — <Client Full Name>`
 - **Email Body & Lead Packaging:** Structured transmission containing:
   - Client full name, title, and organization
@@ -132,8 +132,8 @@ The web platform is designed to connect to the following external cloud services
    - Serves static assets from edge locations globally.  
    - Executes the serverless RFQ API (`POST /api/rfq`).
 2. **Formspree (Form Processing & Lead Dispatch):**  
-   - Forwards verified RFQ submissions directly to KOD's corporate inbox (`info@kodtechnical.com`).  
-   - Form endpoint: `https://formspree.io/f/mnpaljrr`.  
+   - Forwards verified RFQ submissions directly to KOD's designated notification inbox (`aetim8273@gmail.com`).  
+   - Form endpoint: `https://formspree.io/f/moedwrob`.  
    - Recipient inbox management, email formatting, and spam filtering are managed directly within the Formspree dashboard (`https://formspree.io`). No private API keys, SMTP credentials, or custom domain DNS verification are required on Vercel.
 3. **Upstash Redis (Edge-Wide Distributed Rate Limiting):**  
    - Prevents distributed DDoS and automated spam attempts across serverless instances.  
@@ -168,7 +168,7 @@ Before launching under the permanent custom domain and activating live email dis
 - **Current State:** The production API on Vercel currently operates with `RFQ_MOCK_DELIVERY=true` to protect KOD's inbox during testing, returning mock confirmation (`isMock: true`).
 - **Client Action Required:**
   1. **Disable Mock Delivery in Vercel:** Set environment variable `RFQ_MOCK_DELIVERY=false` in Vercel Project Settings (Environment Variables) for Production to enable live Formspree transmission.
-  2. **Verify Formspree Recipient Configuration:** Log in to the [Formspree Dashboard](https://formspree.io) and confirm that form `mnpaljrr` is configured to forward notifications to `info@kodtechnical.com` (or designated engineering quotation recipients).
+  2. **Verify Formspree Recipient Configuration:** Log in to the [Formspree Dashboard](https://formspree.io) and confirm that form `moedwrob` is configured to forward notifications to `aetim8273@gmail.com` (or designated engineering quotation recipients).
   3. **No Resend Credentials Required:** The production delivery engine communicates with Formspree natively; no Resend API key, sender domain DKIM/SPF configuration, or third-party email account is required on Vercel.
   4. **Optional Distributed Rate Limiting (Upstash Redis):**
      - `UPSTASH_REDIS_REST_URL`: Distributed Redis REST endpoint.

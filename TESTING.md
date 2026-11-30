@@ -417,3 +417,44 @@ All 24 expected routes generated:
 - `build` → Exit 0 (24/24 pages generated)
 - RFQ pipeline functional regression: all checks passed
 - Deployment ready: `git push` → Vercel auto-deploy
+
+---
+
+## 18. Chapter 16 — Formspree Endpoint Migration Audit (2026-11-19)
+
+### 18.1 Quality Gate Results
+
+| Gate | Command | Expected | Actual | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| TypeScript Type Check | `npm run type-check` | Exit 0 | Exit 0 | ✅ **PASSED** |
+| ESLint | `npm run lint` | Exit 0, no errors | Exit 0 — `✔ No ESLint warnings or errors` | ✅ **PASSED** |
+| Production Build | `npm run build` | Exit 0, 24 pages | Exit 0 — 24 static pages generated | ✅ **PASSED** |
+
+### 18.2 RFQ Functional & Security Regression Results
+
+| Test Suite | Script | Assertions | Result | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| Chapter 8 RFQ API Tests | `node scripts/test-rfq-api.mjs` | 23 assertions | 23 passed, 0 failed | ✅ **PASSED** |
+| Chapter 13 Formspree Tests | `node scripts/test-ch13-formspree.mjs` | 52 assertions | 52 passed, 0 failed | ✅ **PASSED** |
+| Chapter 14 Readiness Tests | `node scripts/test-chapter-14-readiness.mjs` | 35 assertions | 35 passed, 0 failed | ✅ **PASSED** |
+| **Total** | | **110 assertions** | **110 passed, 0 failed** | ✅ **100% PASSED** |
+
+### 18.3 Endpoint & Security Verification
+
+| Check | Expected | Actual | Status |
+| :--- | :--- | :--- | :--- |
+| `src/lib/email/sender.ts` fallback | `https://formspree.io/f/moedwrob` | `https://formspree.io/f/moedwrob` | ✅ Verified |
+| `.env.local` override | `https://formspree.io/f/moedwrob` | `https://formspree.io/f/moedwrob` | ✅ Verified |
+| `.env.example` template | `https://formspree.io/f/moedwrob` | `https://formspree.io/f/moedwrob` | ✅ Verified |
+| `CLIENT_HANDOVER.md` references | `https://formspree.io/f/moedwrob` | `https://formspree.io/f/moedwrob` | ✅ Verified |
+| Mock Mode Safety | `RFQ_MOCK_DELIVERY=true` | `RFQ_MOCK_DELIVERY=true` | ✅ Maintained |
+| URL Security Guard | `startsWith("https://formspree.io/f/")` | Enforced | ✅ Active |
+| Rate Limiting & Anti-Abuse | 5 req / 10 min, 60s dedupe, honeypot, speed trap | Fully intact | ✅ Active |
+| Email Provider Footprint | Zero Resend / Zero other providers | Formspree native only | ✅ Confirmed |
+
+### 18.4 Chapter 16 Verdict
+
+**VERDICT: CHAPTER 16 COMPLETE — ENDPOINT MIGRATION VERIFIED**
+- Formspree endpoint successfully migrated to `moedwrob`.
+- Safe mock mode strictly preserved.
+- Zero regressions across security, validation, and delivery handling.

@@ -142,7 +142,7 @@ export default function ProjectsPage() {
         "Legacy equipment often suffers extended downtime when original equipment parts become difficult to source through standard commercial channels.",
       resolution:
         "Technical procurement and component re-engineering to supply or fabricate certified, metallurgy-matched replacement parts.",
-      icon: <Layers className="w-5 h-5 text-[#0E121A]" />,
+      icon: <Layers className="w-5 h-5 text-[#1E293B]" />,
     },
   ];
 
@@ -204,7 +204,7 @@ export default function ProjectsPage() {
   ];
 
   return (
-    <div className="flex flex-col bg-[#06080D]">
+    <div className="flex flex-col bg-[#FAFAFA]">
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "/" },
@@ -213,36 +213,32 @@ export default function ProjectsPage() {
       />
 
       {/* ── HEADER SECTION ── */}
-      <section className="relative py-20 sm:py-28 bg-[#0B0E17] border-b border-white/[0.08] overflow-hidden">
+      <section className="relative py-16 sm:py-24 bg-[#FAFAFA] border-b border-[#EFF3F7] overflow-hidden">
         <div
-          className="absolute inset-0 opacity-[0.035] pointer-events-none select-none"
+          className="absolute inset-0 opacity-[0.025] pointer-events-none select-none"
           aria-hidden="true"
           style={{
             backgroundImage:
-              "radial-gradient(circle at 1px 1px, rgba(255,255,255,0.7) 1px, transparent 0)",
+              "radial-gradient(circle at 1px 1px, rgba(100,116,123,0.2) 1px, transparent 0)",
             backgroundSize: "32px 32px",
           }}
         />
-        <div
-          className="absolute top-0 right-10 w-[500px] h-[500px] opacity-[0.07] pointer-events-none"
-          aria-hidden="true"
-          style={{
-            background: "radial-gradient(circle, #C5A059 0%, transparent 70%)",
-          }}
-        />
-        <div className="absolute top-0 inset-x-0 gold-hairline opacity-60" aria-hidden="true" />
+        <div className="absolute top-0 right-10 w-[500px] h-[500px] opacity-[0.05] pointer-events-none" aria-hidden="true" style={{
+          background: "radial-gradient(circle, #C5A059 0%, transparent 70%)",
+        }} />
+        <div className="absolute top-0 inset-x-0 gold-hairline opacity-40" aria-hidden="true" />
 
         <Container size="default">
           <Reveal direction="up">
             <div className="flex flex-col items-start gap-4 max-w-3xl">
-              <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#C5A059] flex items-center gap-2">
+              <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#8C733E] flex items-center gap-2">
                 <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                 OPERATIONAL DOMAINS &amp; ENGINEERING SCOPES
               </span>
-              <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight text-industrial-white leading-[1.08]">
-                Engineering Capabilities &amp; <span className="text-gradient-gold">Field Experience</span>
+              <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight text-[#1E293B] leading-[1.08]">
+                Engineering Capabilities & <span className="text-gradient-gold">Field Experience</span>
               </h1>
-              <p className="text-base sm:text-lg text-industrial-platinum/90 leading-relaxed font-normal mt-1">
+              <p className="text-base sm:text-lg text-[#64748B] leading-relaxed font-normal mt-1">
                 KOD Technical Services provides hands-on engineering servicing across upstream flowstations, downstream processing plants, marine terminals, and industrial utility installations throughout Nigeria.
               </p>
             </div>
@@ -251,10 +247,10 @@ export default function ProjectsPage() {
       </section>
 
       {/* ── TRANSPARENCY NOTICE ── */}
-      <section className="py-6 bg-[#06080D] border-b border-white/[0.06]">
+      <section className="py-6 bg-[#FAFAFA] border-b border-[#EFF3F7]">
         <Container size="default">
           <Reveal direction="up">
-            <TechCallout variant="neutral" kicker="CLIENT CONFIDENTIALITY &amp; CASE STUDY NOTICE">
+            <TechCallout variant="neutral" kicker="CLIENT CONFIDENTIALITY & CASE STUDY NOTICE">
               To respect client non-disclosure agreements and commercial confidentiality, specific operator names, offshore platform identifiers, and contract details are shared only during formal commercial engagement. All field photography presented documents authentic KOD personnel and equipment operations.
             </TechCallout>
           </Reveal>
@@ -262,21 +258,18 @@ export default function ProjectsPage() {
       </section>
 
       {/* ── FIELD OPERATIONS PHOTO GALLERY ── */}
-      <section className="py-20 sm:py-28 bg-[#06080D] border-b border-white/[0.08]" aria-labelledby="field-gallery-heading">
+      <section className="py-20 sm:py-28 bg-[#FAFAFA] border-b border-[#EFF3F7]" aria-labelledby="field-gallery-heading">
         <Container size="default">
           <Reveal direction="up">
             <div className="max-w-2xl mb-12">
-              <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#C5A059] flex items-center gap-2">
+              <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#8C733E] flex items-center gap-2">
                 <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                 AUTHENTICATED FIELD PHOTOGRAPHY
               </span>
-              <h2
-                id="field-gallery-heading"
-                className="font-display text-3xl sm:text-4xl font-bold text-industrial-white mt-2 leading-tight"
-              >
-                Equipment &amp; Site Operations Record
+              <h2 id="field-gallery-heading" className="font-display text-3xl sm:text-4xl font-extrabold text-[#1E293B] mt-2 leading-tight">
+                Equipment & Site Operations Record
               </h2>
-              <p className="text-sm sm:text-base text-industrial-silver mt-2 leading-relaxed">
+              <p className="text-sm sm:text-base text-[#64748B] mt-2 leading-relaxed">
                 The photographs below document actual KOD Technical Services field deployments across oil and gas facilities in Rivers State and the Niger Delta region.
               </p>
             </div>
@@ -286,7 +279,7 @@ export default function ProjectsPage() {
             {fieldPhotos.map((photo) => (
               <div
                 key={photo.src}
-                className="photo-frame group relative rounded-sm overflow-hidden border border-white/[0.08] hover:border-[#C5A059]/60 transition-all duration-300 bg-[#111622] shadow-sm hover:shadow-[0_12px_30px_rgba(0,0,0,0.8),0_0_20px_rgba(197,160,89,0.15)]"
+                className="photo-frame group relative rounded-sm overflow-hidden border border-[#EFF3F7] bg-white shadow-[0_4px_14px_rgba(30,41,59,0.06)]"
               >
                 <div className="relative aspect-[16/10]">
                   <Image
@@ -296,45 +289,39 @@ export default function ProjectsPage() {
                     className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#06080D]/90 via-[#06080D]/20 to-transparent pointer-events-none" />
-                </div>
-                <div className="absolute bottom-0 left-0 right-0 p-3.5 flex items-center justify-between">
-                  <span className="font-mono text-[11px] text-industrial-white bg-[#06080D]/90 px-2.5 py-1 rounded-sm backdrop-blur-sm border border-white/10 font-semibold">
-                    {photo.caption}
-                  </span>
-                  <span className="font-mono text-[9px] uppercase tracking-wider text-[#F4E7BD] bg-[#C5A059]/20 backdrop-blur-sm px-2 py-0.5 rounded-sm border border-[#C5A059]/30">
-                    {photo.domain}
-                  </span>
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#1E293B]/80 via-transparent to-transparent pointer-events-none" />
+                  <div className="absolute bottom-0 left-0 right-0 p-3.5 flex items-center justify-between">
+                    <span className="font-mono text-[11px] text-[#FAFAFA] bg-[#1E293B]/85 px-2.5 py-1 rounded-sm backdrop-blur-sm border border-[#1E293B]/20 font-semibold">
+                      {photo.caption}
+                    </span>
+                    <span className="font-mono text-[9px] uppercase tracking-wider text-[#FAFAFA] bg-[#C5A059]/80 backdrop-blur-sm px-2 py-0.5 rounded-sm border border-[#C5A059]/80">
+                      {photo.domain}
+                    </span>
+                  </div>
                 </div>
               </div>
             ))}
           </RevealGroup>
 
-          <p className="mt-8 text-xs text-industrial-silver font-mono">
+          <p className="mt-8 text-xs text-[#94A3B8] font-mono text-center">
             * All photographs document actual KOD Technical Services field deployments. Proprietary client tags and facility names are withheld under commercial confidentiality agreements.
           </p>
         </Container>
       </section>
 
-      {/* ── SECTION 1: OPERATIONAL ENVIRONMENTS & MACHINERY TYPES ── */}
-      <section
-        className="py-20 sm:py-28 bg-[#0B0E17] border-b border-white/[0.08]"
-        aria-labelledby="domains-heading"
-      >
+      {/* ── OPERATIONAL ENVIRONMENTS & MACHINERY TYPES ── */}
+      <section className="py-20 sm:py-28 bg-[#FAFAFA]" aria-labelledby="domains-heading">
         <Container size="default">
           <Reveal direction="up">
             <div className="max-w-2xl mb-14">
-              <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#C5A059] flex items-center gap-2">
+              <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#8C733E] flex items-center gap-2">
                 <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                 OPERATING DOMAINS
               </span>
-              <h2
-                id="domains-heading"
-                className="font-display text-3xl sm:text-4xl font-bold text-industrial-white mt-2 leading-tight"
-              >
-                Industrial Sectors &amp; Relevant Machinery
+              <h2 id="domains-heading" className="font-display text-3xl sm:text-4xl font-extrabold text-[#1E293B] mt-2 leading-tight">
+                Industrial Sectors & Relevant Machinery
               </h2>
-              <p className="text-sm sm:text-base text-industrial-silver mt-2 leading-relaxed">
+              <p className="text-sm sm:text-base text-[#64748B] mt-2 leading-relaxed">
                 Representative operating sectors where KOD Technical Services deploys rotating machinery maintenance, precision alignment, and machine shop capabilities.
               </p>
             </div>
@@ -344,29 +331,29 @@ export default function ProjectsPage() {
             {operationalDomains.map((domain) => (
               <div
                 key={domain.id}
-                className="p-8 rounded-sm bg-[#111622] border border-white/[0.08] flex flex-col justify-between card-gold-top h-full card-hover-gold"
+                className="p-8 rounded-sm bg-white border border-[#EFF3F7] flex flex-col justify-between shadow-[0_4px_14px_rgba(30,41,59,0.06)] transition-all hover:border-[#C5A059]/50"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-3.5">
-                    <span className="font-mono text-xs font-bold text-[#C5A059]">
+                    <span className="font-mono text-xs font-bold text-[#8C733E]">
                       {"// "}{domain.id}
                     </span>
                     <Badge variant="cyan">{domain.environment}</Badge>
                   </div>
 
-                  <h3 className="font-display text-xl font-bold text-industrial-white">
+                  <h3 className="font-display text-xl font-extrabold text-[#1E293B]">
                     {domain.title}
                   </h3>
 
-                  <p className="text-sm text-industrial-platinum/85 mt-3 leading-relaxed">
+                  <p className="text-sm text-[#64748B] mt-3 leading-relaxed">
                     {domain.description}
                   </p>
 
-                  <div className="mt-5 pt-4 border-t border-white/[0.06] flex flex-col gap-2">
-                    <span className="font-mono text-[11px] font-bold uppercase text-industrial-silver tracking-wider">
+                  <div className="mt-5 pt-4 border-t border-[#EFF3F7] flex flex-col gap-2">
+                    <span className="font-mono text-[11px] font-bold uppercase text-[#94A3B8] tracking-wider">
                       Relevant Equipment Types:
                     </span>
-                    <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono text-industrial-platinum/90">
+                    <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono text-[#64748B]">
                       {domain.machineryTypes.map((item, idx) => (
                         <li key={idx} className="flex items-center gap-2">
                           <CheckCircle2 className="w-3.5 h-3.5 text-[#C5A059] shrink-0" aria-hidden="true" />
@@ -377,14 +364,14 @@ export default function ProjectsPage() {
                   </div>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-white/[0.06] flex flex-wrap items-center gap-1.5">
-                  <span className="font-mono text-[10px] uppercase text-industrial-silver mr-1">
+                <div className="mt-6 pt-4 border-t border-[#EFF3F7] flex flex-wrap items-center gap-1.5">
+                  <span className="font-mono text-[10px] uppercase text-[#94A3B8] mr-1">
                     Applicable Disciplines:
                   </span>
                   {domain.relevantServices.map((srv, idx) => (
                     <span
                       key={idx}
-                      className="font-mono text-[11px] px-2 py-0.5 rounded-sm bg-[#06080D] border border-white/[0.06] text-[#F4E7BD]"
+                      className="font-mono text-[11px] px-2 py-0.5 rounded-sm bg-[#F5F7FA] border border-[#EFF3F7] text-[#64748B]"
                     >
                       {srv}
                     </span>
@@ -396,11 +383,8 @@ export default function ProjectsPage() {
         </Container>
       </section>
 
-      {/* ── SECTION 2: CONTRAST BREAKOUT — ARCHITECTURAL WARM IVORY ── */}
-      <section
-        className="py-20 sm:py-28 bg-[#F7F5EE] text-[#0E121A] relative"
-        aria-labelledby="challenges-heading"
-      >
+      {/* ── CONTRAST BREAKOUT — MECHANICAL FAILURE MODES ── */}
+      <section className="py-20 sm:py-28 bg-[#F5F7FA]" aria-labelledby="challenges-heading">
         <Container size="default">
           <Reveal direction="up">
             <div className="max-w-2xl mb-14">
@@ -408,13 +392,10 @@ export default function ProjectsPage() {
                 <span className="w-1.5 h-1.5 bg-[#8C733E]" />
                 ROOT-CAUSE PROBLEM RESOLUTION
               </span>
-              <h2
-                id="challenges-heading"
-                className="font-display text-3xl sm:text-4xl font-bold text-[#0E121A] mt-2 leading-tight"
-              >
+              <h2 id="challenges-heading" className="font-display text-3xl sm:text-4xl font-extrabold text-[#1E293B] mt-2 leading-tight">
                 Mechanical Failure Modes We Rectify
               </h2>
-              <p className="text-sm sm:text-base text-[#4A5260] mt-2 leading-relaxed">
+              <p className="text-sm sm:text-base text-[#64748B] mt-2 leading-relaxed">
                 Our technicians and machine shop personnel focus on identifying and correcting the underlying mechanical causes behind equipment failure.
               </p>
             </div>
@@ -424,12 +405,12 @@ export default function ProjectsPage() {
             {engineeringChallenges.map((item, idx) => (
               <div
                 key={idx}
-                className="p-7 sm:p-8 rounded-sm bg-white border border-[#12151B]/10 shadow-[0_4px_16px_rgba(0,0,0,0.04)] flex flex-col gap-4 h-full"
+                className="p-7 sm:p-8 rounded-sm bg-white border border-[#EFF3F7] flex flex-col gap-4 h-full shadow-[0_4px_16px_rgba(0,0,0,0.04)] transition-all hover:border-[#C5A059]/50"
               >
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2.5">
                     {item.icon}
-                    <h3 className="font-display text-lg font-bold text-[#0E121A]">
+                    <h3 className="font-display text-lg font-extrabold text-[#1E293B]">
                       {item.title}
                     </h3>
                   </div>
@@ -437,10 +418,10 @@ export default function ProjectsPage() {
                     0{idx + 1}
                   </span>
                 </div>
-                <p className="text-sm text-[#4A5260] leading-relaxed">
+                <p className="text-sm text-[#64748B] leading-relaxed">
                   {item.challenge}
                 </p>
-                <div className="p-4 rounded-sm bg-[#F7F5EE] border border-[#12151B]/08 text-xs text-[#0E121A] leading-relaxed mt-auto font-mono">
+                <div className="p-4 rounded-sm bg-[#F5F7FA] border border-[#EFF3F7] text-xs text-[#64748B] leading-relaxed mt-auto font-mono">
                   <strong className="text-[#8C733E] uppercase block mb-1">
                     Technical Resolution Protocol:
                   </strong>
@@ -452,34 +433,31 @@ export default function ProjectsPage() {
         </Container>
       </section>
 
-      {/* ── SECTION 3: INQUIRY & TURNAROUND COLLABORATION ── */}
-      <section className="py-20 sm:py-28 bg-[#06080D]" aria-labelledby="discuss-project-heading">
+      {/* ── INQUIRY & TURNAROUND COLLABORATION ── */}
+      <section className="py-20 sm:py-28 bg-[#F5F7FA]" aria-labelledby="discuss-project-heading">
         <Container size="default">
           <Reveal direction="up">
-            <div className="relative p-8 sm:p-14 rounded-sm bg-gradient-to-r from-[#0B0E17] via-[#111622] to-[#0B0E17] border border-[#C5A059]/40 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-10 shadow-[0_25px_60px_rgba(0,0,0,0.9),0_0_35px_rgba(197,160,89,0.18)]">
+            <div className="relative p-8 sm:p-14 rounded-sm bg-white border border-[#EFF3F7] shadow-[0_8px_24px_rgba(30,41,59,0.06)] flex flex-col lg:flex-row items-start lg:items-center justify-between gap-10">
               <span className="hud-bracket-tl" aria-hidden="true" />
               <span className="hud-bracket-tr" aria-hidden="true" />
               <span className="hud-bracket-bl" aria-hidden="true" />
               <span className="hud-bracket-br" aria-hidden="true" />
 
               <div className="flex flex-col gap-3.5 max-w-2xl">
-                <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#C5A059] flex items-center gap-2">
+                <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#8C733E] flex items-center gap-2">
                   <span className="w-1.5 h-1.5 bg-[#C5A059]" />
-                  TURNAROUND &amp; MAINTENANCE COLLABORATION
+                  TURNAROUND & MAINTENANCE COLLABORATION
                 </span>
-                <h2
-                  id="discuss-project-heading"
-                  className="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-industrial-white leading-tight"
-                >
+                <h2 id="discuss-project-heading" className="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#1E293B] leading-tight">
                   Discuss an Upcoming Maintenance Window or Breakdown
                 </h2>
-                <p className="text-sm sm:text-base text-industrial-platinum/90 leading-relaxed">
+                <p className="text-sm sm:text-base text-[#64748B] leading-relaxed">
                   Whether planning a major facility turnaround overhaul, requiring casing line-boring, or responding to high machinery vibration, our Port Harcourt engineering team is ready to assist.
                 </p>
-                <div className="flex flex-wrap items-center gap-4 text-xs font-mono text-industrial-silver pt-2">
-                  <span>Facility: <strong className="text-white">{COMPANY_INFO.headquarters}</strong></span>
+                <div className="flex flex-wrap items-center gap-4 text-xs font-mono text-[#94A3B8] pt-2">
+                  <span>Facility: <strong className="text-[#1E293B]">{COMPANY_INFO.headquarters}</strong></span>
                   <span>&bull;</span>
-                  <span>Phone: <strong className="text-white">{COMPANY_INFO.primaryPhone}</strong></span>
+                  <span>Phone: <strong className="text-[#1E293B]">{COMPANY_INFO.primaryPhone}</strong></span>
                 </div>
               </div>
 
@@ -491,7 +469,7 @@ export default function ProjectsPage() {
                 </Link>
                 <a
                   href={`tel:${COMPANY_INFO.primaryPhoneRaw}`}
-                  className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-sm bg-[#06080D] border border-white/15 text-industrial-white font-mono text-xs font-bold uppercase tracking-wider hover:border-[#C5A059] hover:text-[#F4E7BD] transition-all text-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059]"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-sm bg-[#F5F7FA] border border-[#EFF3F7] text-[#1E293B] font-mono text-xs font-bold uppercase tracking-wider hover:border-[#C5A059] hover:text-[#C5A059] transition-all text-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059]"
                 >
                   <Phone className="w-4 h-4 text-telemetry-green" aria-hidden="true" />
                   <span>Call Hotline</span>

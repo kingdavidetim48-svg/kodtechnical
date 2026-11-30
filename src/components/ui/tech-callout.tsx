@@ -16,23 +16,23 @@ export function TechCallout({
   ...props
 }: TechCalloutProps) {
   const variantStyles = {
-    amber: "border-l-amber-primary bg-amber-primary/5 text-industrial-platinum",
-    cyan: "border-l-cyan-telemetry bg-cyan-telemetry/5 text-industrial-platinum",
-    green: "border-l-telemetry-green bg-telemetry-green/5 text-industrial-platinum",
-    neutral: "border-l-white/20 bg-white/5 text-industrial-platinum",
+    amber: "border-[#C5A059]/30 bg-[#C5A059]/5 text-[#64748B]",
+    cyan: "border-[#C5A059]/30 bg-[#C5A059]/5 text-[#64748B]",
+    green: "border-[#C5A059]/30 bg-[#C5A059]/5 text-[#64748B]",
+    neutral: "border-[#EFF3F7]/30 bg-[#FAFAFA] text-[#64748B]",
   };
 
   const kickerStyles = {
-    amber: "text-amber-primary",
-    cyan: "text-cyan-telemetry",
-    green: "text-telemetry-green",
-    neutral: "text-industrial-silver",
+    amber: "text-[#C5A059]",
+    cyan: "text-[#C5A059]",
+    green: "text-[#C5A059]",
+    neutral: "text-[#64748B]",
   };
 
   return (
     <div
       className={cn(
-        "border-l-2 p-4 sm:p-5 rounded-r-sm backdrop-blur-sm border-t border-r border-b border-white/5",
+        "border-l-2 p-4 sm:p-5 rounded-r-sm border-t border-r border-b border-[#EFF3F7]",
         variantStyles[variant],
         className
       )}
@@ -51,9 +51,11 @@ export function TechCallout({
               {kicker}
             </span>
           )}
-          <div className="text-sm leading-relaxed">{children}</div>
+          <div className="text-sm leading-relaxed text-[#1E293B]">{children}</div>
         </div>
       </div>
     </div>
   );
 }
+
+TechCallout.displayName = "TechCallout";

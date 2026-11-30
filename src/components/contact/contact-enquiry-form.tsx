@@ -265,7 +265,7 @@ export function ContactEnquiryForm() {
   const fallbackMailto = `mailto:${COMPANY_INFO.primaryEmail}?subject=${fallbackSubject}&body=${fallbackBody}`;
 
   return (
-    <div className="p-7 sm:p-10 rounded-sm bg-[#111622] border border-[#C5A059]/35 shadow-[0_25px_60px_rgba(0,0,0,0.85),0_0_30px_rgba(197,160,89,0.12)] relative">
+    <div className="p-7 sm:p-10 rounded-sm bg-white border border-[#EFF3F7] shadow-[0_4px_14px_rgba(30,41,59,0.06)] relative">
       {/* Precision corner brackets */}
       <span className="hud-bracket-tl" aria-hidden="true" />
       <span className="hud-bracket-tr" aria-hidden="true" />
@@ -275,18 +275,18 @@ export function ContactEnquiryForm() {
       {/* Form Header */}
       <div className="flex flex-col gap-2 mb-6">
         <div className="flex items-center justify-between">
-          <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#C5A059] flex items-center gap-2">
+          <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#8C733E] flex items-center gap-2">
             <span className="w-1.5 h-1.5 bg-[#C5A059]" />
             ENGINEERING SPECIFICATION DESK
           </span>
-          <span className="font-mono text-[10px] text-industrial-silver uppercase tracking-wider">
+          <span className="font-mono text-[10px] text-[#94A3B8] uppercase tracking-wider">
             PORT HARCOURT &bull; RFQ PORTAL
           </span>
         </div>
-        <h3 className="font-display text-2xl font-bold text-industrial-white">
+        <h3 className="font-display text-2xl font-extrabold text-[#1E293B]">
           Request for Quotation (RFQ)
         </h3>
-        <p className="text-xs sm:text-sm text-industrial-platinum/80 leading-relaxed">
+        <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
           Provide your equipment parameters and operational scope below. All requests are routed directly to our rotating machinery engineering team for technical assessment.
         </p>
       </div>
@@ -297,12 +297,12 @@ export function ContactEnquiryForm() {
           {submissionSuccess.isMock ? (
             /* Mock / unconfigured mode — amber warning banner */
             <div className="p-5 rounded-sm bg-amber-primary/10 border border-amber-primary/30 flex items-start gap-3.5">
-              <CheckCircle2 className="w-5 h-5 text-amber-primary shrink-0 mt-0.5" aria-hidden="true" />
+              <CheckCircle2 className="w-5 h-5 text-[#C5A059] shrink-0 mt-0.5" aria-hidden="true" />
               <div className="flex flex-col gap-1">
-                <span className="font-mono text-xs font-bold uppercase text-amber-primary">
+                <span className="font-mono text-xs font-bold uppercase text-[#C5A059]">
                   Enquiry Logged — Delivery Pending Configuration
                 </span>
-                <p className="text-xs sm:text-sm text-industrial-platinum leading-relaxed">
+                <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
                   Thank you, <strong>{formData.fullName}</strong>. Your Request for Quotation for{" "}
                   <strong>{submissionSuccess.serviceTitle}</strong> has been received. Email dispatch is currently
                   pending final configuration — our team will follow up through direct channels.
@@ -317,7 +317,7 @@ export function ContactEnquiryForm() {
                 <span className="font-mono text-xs font-bold uppercase text-telemetry-green">
                   RFQ Successfully Transmitted
                 </span>
-                <p className="text-xs sm:text-sm text-industrial-platinum leading-relaxed">
+                <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
                   Thank you, <strong>{formData.fullName}</strong>. Your Request for Quotation for{" "}
                   <strong>{submissionSuccess.serviceTitle}</strong> has been logged by our Port Harcourt operations desk.
                 </p>
@@ -326,31 +326,31 @@ export function ContactEnquiryForm() {
           )}
 
           {/* Reference Card */}
-          <div className="p-5 rounded-sm bg-navy-base border border-white/10 flex flex-col gap-4">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-white/10">
+          <div className="p-5 rounded-sm bg-[#FAFAFA] border border-[#EFF3F7] flex flex-col gap-4">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-[#EFF3F7]">
               <div className="flex flex-col">
-                <span className="font-mono text-[11px] uppercase text-industrial-silver">
+                <span className="font-mono text-[11px] uppercase text-[#94A3B8]">
                   Assigned Reference ID
                 </span>
-                <span className="font-mono text-base sm:text-lg font-bold text-amber-primary">
+                <span className="font-mono text-base sm:text-lg font-bold text-[#C5A059]">
                   {submissionSuccess.referenceId}
                 </span>
               </div>
               <div className="flex flex-col sm:text-right">
-                <span className="font-mono text-[11px] uppercase text-industrial-silver">
+                <span className="font-mono text-[11px] uppercase text-[#94A3B8]">
                   Logged Timestamp
                 </span>
-                <span className="font-mono text-xs text-industrial-white">
+                <span className="font-mono text-xs text-[#1E293B]">
                   {submissionSuccess.submittedAt}
                 </span>
               </div>
             </div>
 
             <div className="flex flex-col gap-2">
-              <span className="font-mono text-xs font-bold uppercase text-industrial-white">
+              <span className="font-mono text-xs font-bold uppercase text-[#1E293B]">
                 Engineering Review Protocol
               </span>
-              <ul className="text-xs text-industrial-silver leading-relaxed flex flex-col gap-1.5 list-disc pl-4">
+              <ul className="text-xs text-[#64748B] leading-relaxed flex flex-col gap-1.5 list-disc pl-4">
                 <li>
                   Our machinery engineers will review the operating parameters, equipment tags, and service scope.
                 </li>
@@ -367,7 +367,7 @@ export function ContactEnquiryForm() {
             <div className="pt-2 flex flex-col sm:flex-row gap-3">
               <a
                 href={`tel:${COMPANY_INFO.primaryPhoneRaw}`}
-                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-sm bg-navy-surface border border-white/15 text-industrial-white font-mono text-xs font-bold uppercase hover:bg-navy-elevated transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-sm bg-[#F5F7FA] border border-[#EFF3F7] text-[#1E293B] font-mono text-xs font-bold uppercase hover:bg-[#EFF3F7] transition-colors"
               >
                 <Phone className="w-3.5 h-3.5 text-telemetry-green" aria-hidden="true" />
                 <span>Call Desk With Reference ID</span>
@@ -375,7 +375,7 @@ export function ContactEnquiryForm() {
               <button
                 type="button"
                 onClick={handleReset}
-                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-sm bg-transparent border border-white/10 text-industrial-silver font-mono text-xs font-bold uppercase hover:text-industrial-white hover:border-white/20 transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-sm bg-transparent border border-[#EFF3F7] text-[#64748B] font-mono text-xs font-bold uppercase hover:text-[#1E293B] hover:border-[#1E293B] transition-colors"
               >
                 <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>Submit Another RFQ</span>
@@ -409,7 +409,7 @@ export function ContactEnquiryForm() {
                   <span className="font-mono text-xs font-bold uppercase text-telemetry-red">
                     {submissionError.title}
                   </span>
-                  <p className="text-xs text-industrial-platinum leading-relaxed">
+                  <p className="text-xs text-[#64748B] leading-relaxed">
                     {submissionError.message}
                   </p>
                 </div>
@@ -419,14 +419,14 @@ export function ContactEnquiryForm() {
                 <div className="pt-2 border-t border-telemetry-red/20 flex flex-col sm:flex-row gap-2">
                   <a
                     href={fallbackMailto}
-                    className="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-sm bg-amber-primary text-navy-void font-mono text-xs font-bold uppercase hover:bg-amber-hover transition-colors"
+                    className="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-sm bg-[#C5A059] text-[#FAFAFA] font-mono text-xs font-bold uppercase hover:bg-[#B28D46] transition-colors"
                   >
                     <Mail className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>Dispatch via Pre-filled Email</span>
                   </a>
                   <a
                     href={`tel:${COMPANY_INFO.primaryPhoneRaw}`}
-                    className="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-sm bg-navy-base border border-white/15 text-industrial-white font-mono text-xs font-bold uppercase hover:bg-navy-surface transition-colors"
+                    className="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-sm bg-[#F5F7FA] border border-[#EFF3F7] text-[#1E293B] font-mono text-xs font-bold uppercase hover:bg-[#EFF3F7] transition-colors"
                   >
                     <Phone className="w-3.5 h-3.5 text-telemetry-green" aria-hidden="true" />
                     <span>Call Desk Direct</span>
@@ -439,8 +439,8 @@ export function ContactEnquiryForm() {
           {/* 1. Client Identity & Organization */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="flex flex-col gap-1.5">
-              <label htmlFor="fullName" className="text-xs font-mono font-semibold text-industrial-platinum">
-                Full Name <span className="text-amber-primary" aria-hidden="true">*</span>
+              <label htmlFor="fullName" className="text-xs font-mono font-semibold text-[#64748B]">
+                Full Name <span className="text-[#C5A059]" aria-hidden="true">*</span>
               </label>
               <input
                 type="text"
@@ -451,7 +451,7 @@ export function ContactEnquiryForm() {
                 value={formData.fullName}
                 onChange={handleChange}
                 placeholder="e.g. Engr. Emmanuel Davies"
-                className={`w-full h-11 px-3.5 rounded-sm bg-navy-base border text-sm text-industrial-white placeholder:text-industrial-silver/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-primary transition-colors disabled:opacity-50 ${errors.fullName ? "border-telemetry-red" : "border-white/10 hover:border-white/20"
+                className={`w-full h-11 px-3.5 rounded-sm bg-[#FAFAFA] border text-sm text-[#1E293B] placeholder:text-[#94A3B8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] transition-colors disabled:opacity-50 ${errors.fullName ? "border-telemetry-red" : "border-[#EFF3F7] hover:border-[#C5A059]/50"
                   }`}
                 aria-invalid={errors.fullName ? "true" : undefined}
                 aria-describedby={errors.fullName ? "fullName-error" : undefined}
@@ -465,8 +465,8 @@ export function ContactEnquiryForm() {
             </div>
 
             <div className="flex flex-col gap-1.5">
-              <label htmlFor="companyName" className="text-xs font-mono font-semibold text-industrial-platinum">
-                Company / Organization <span className="text-amber-primary" aria-hidden="true">*</span>
+              <label htmlFor="companyName" className="text-xs font-mono font-semibold text-[#64748B]">
+                Company / Organization <span className="text-[#C5A059]" aria-hidden="true">*</span>
               </label>
               <input
                 type="text"
@@ -477,7 +477,7 @@ export function ContactEnquiryForm() {
                 value={formData.companyName}
                 onChange={handleChange}
                 placeholder="e.g. Niger Delta Operating Co."
-                className={`w-full h-11 px-3.5 rounded-sm bg-navy-base border text-sm text-industrial-white placeholder:text-industrial-silver/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-primary transition-colors disabled:opacity-50 ${errors.companyName ? "border-telemetry-red" : "border-white/10 hover:border-white/20"
+                className={`w-full h-11 px-3.5 rounded-sm bg-[#FAFAFA] border text-sm text-[#1E293B] placeholder:text-[#94A3B8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] transition-colors disabled:opacity-50 ${errors.companyName ? "border-telemetry-red" : "border-[#EFF3F7] hover:border-[#C5A059]/50"
                   }`}
                 aria-invalid={errors.companyName ? "true" : undefined}
                 aria-describedby={errors.companyName ? "companyName-error" : undefined}
@@ -494,8 +494,8 @@ export function ContactEnquiryForm() {
           {/* 2. Work Email & Contact Phone */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="flex flex-col gap-1.5">
-              <label htmlFor="workEmail" className="text-xs font-mono font-semibold text-industrial-platinum">
-                Business Work Email <span className="text-amber-primary" aria-hidden="true">*</span>
+              <label htmlFor="workEmail" className="text-xs font-mono font-semibold text-[#64748B]">
+                Business Work Email <span className="text-[#C5A059]" aria-hidden="true">*</span>
               </label>
               <input
                 type="email"
@@ -506,7 +506,7 @@ export function ContactEnquiryForm() {
                 value={formData.workEmail}
                 onChange={handleChange}
                 placeholder="e.g. edavies@energycorp.ng"
-                className={`w-full h-11 px-3.5 rounded-sm bg-navy-base border text-sm text-industrial-white placeholder:text-industrial-silver/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-primary transition-colors disabled:opacity-50 ${errors.workEmail ? "border-telemetry-red" : "border-white/10 hover:border-white/20"
+                className={`w-full h-11 px-3.5 rounded-sm bg-[#FAFAFA] border text-sm text-[#1E293B] placeholder:text-[#94A3B8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] transition-colors disabled:opacity-50 ${errors.workEmail ? "border-telemetry-red" : "border-[#EFF3F7] hover:border-[#C5A059]/50"
                   }`}
                 aria-invalid={errors.workEmail ? "true" : undefined}
                 aria-describedby={errors.workEmail ? "workEmail-error" : undefined}
@@ -520,8 +520,8 @@ export function ContactEnquiryForm() {
             </div>
 
             <div className="flex flex-col gap-1.5">
-              <label htmlFor="phoneNumber" className="text-xs font-mono font-semibold text-industrial-platinum">
-                Contact Phone / WhatsApp <span className="text-amber-primary" aria-hidden="true">*</span>
+              <label htmlFor="phoneNumber" className="text-xs font-mono font-semibold text-[#64748B]">
+                Contact Phone / WhatsApp <span className="text-[#C5A059]" aria-hidden="true">*</span>
               </label>
               <input
                 type="tel"
@@ -532,7 +532,7 @@ export function ContactEnquiryForm() {
                 value={formData.phoneNumber}
                 onChange={handleChange}
                 placeholder="e.g. +234 803 000 0000"
-                className={`w-full h-11 px-3.5 rounded-sm bg-navy-base border text-sm text-industrial-white placeholder:text-industrial-silver/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-primary transition-colors disabled:opacity-50 ${errors.phoneNumber ? "border-telemetry-red" : "border-white/10 hover:border-white/20"
+                className={`w-full h-11 px-3.5 rounded-sm bg-[#FAFAFA] border text-sm text-[#1E293B] placeholder:text-[#94A3B8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] transition-colors disabled:opacity-50 ${errors.phoneNumber ? "border-telemetry-red" : "border-[#EFF3F7] hover:border-[#C5A059]/50"
                   }`}
                 aria-invalid={errors.phoneNumber ? "true" : undefined}
                 aria-describedby={errors.phoneNumber ? "phoneNumber-error" : undefined}
@@ -549,8 +549,8 @@ export function ContactEnquiryForm() {
           {/* 3. Service Discipline & Project Location */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="flex flex-col gap-1.5">
-              <label htmlFor="serviceRequired" className="text-xs font-mono font-semibold text-industrial-platinum">
-                Primary Service Discipline <span className="text-amber-primary" aria-hidden="true">*</span>
+              <label htmlFor="serviceRequired" className="text-xs font-mono font-semibold text-[#64748B]">
+                Primary Service Discipline <span className="text-[#C5A059]" aria-hidden="true">*</span>
               </label>
               <div className="relative">
                 <select
@@ -560,21 +560,21 @@ export function ContactEnquiryForm() {
                   disabled={isSubmitting}
                   value={formData.serviceRequired}
                   onChange={handleChange}
-                  className={`w-full h-11 px-3.5 rounded-sm bg-navy-base border text-sm text-industrial-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-primary transition-colors appearance-none disabled:opacity-50 ${errors.serviceRequired ? "border-telemetry-red" : "border-white/10 hover:border-white/20"
+                  className={`w-full h-11 px-3.5 rounded-sm bg-[#FAFAFA] border text-sm text-[#1E293B] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] transition-colors appearance-none disabled:opacity-50 ${errors.serviceRequired ? "border-telemetry-red" : "border-[#EFF3F7] hover:border-[#C5A059]/50"
                     }`}
                   aria-invalid={errors.serviceRequired ? "true" : undefined}
                   aria-describedby={errors.serviceRequired ? "serviceRequired-error" : undefined}
                 >
-                  <option value="" disabled className="bg-navy-void text-industrial-silver">
+                  <option value="" disabled className="bg-white text-[#94A3B8]">
                     -- Select Engineering Discipline --
                   </option>
                   {ENGINEERING_SERVICES.map((service) => (
-                    <option key={service.id} value={service.slug} className="bg-navy-void text-industrial-white">
+                    <option key={service.id} value={service.slug} className="bg-white text-[#1E293B]">
                       {service.title} ({service.category})
                     </option>
                   ))}
                 </select>
-                <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3.5 text-industrial-silver">
+                <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3.5 text-[#94A3B8]">
                   <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20">
                     <path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" />
                   </svg>
@@ -589,8 +589,8 @@ export function ContactEnquiryForm() {
             </div>
 
             <div className="flex flex-col gap-1.5">
-              <label htmlFor="projectLocation" className="text-xs font-mono font-semibold text-industrial-platinum">
-                Project / Field Location <span className="text-industrial-silver font-normal">(Optional)</span>
+              <label htmlFor="projectLocation" className="text-xs font-mono font-semibold text-[#64748B]">
+                Project / Field Location <span className="text-[#94A3B8] font-normal">(Optional)</span>
               </label>
               <input
                 type="text"
@@ -600,7 +600,7 @@ export function ContactEnquiryForm() {
                 value={formData.projectLocation}
                 onChange={handleChange}
                 placeholder="e.g. Onne, Bonny Island, Escravos, PH Shop"
-                className="w-full h-11 px-3.5 rounded-sm bg-navy-base border border-white/10 hover:border-white/20 text-sm text-industrial-white placeholder:text-industrial-silver/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-primary transition-colors disabled:opacity-50"
+                className="w-full h-11 px-3.5 rounded-sm bg-[#FAFAFA] border border-[#EFF3F7] hover:border-[#C5A059]/50 text-sm text-[#1E293B] placeholder:text-[#94A3B8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] transition-colors disabled:opacity-50"
               />
             </div>
           </div>
@@ -608,7 +608,7 @@ export function ContactEnquiryForm() {
           {/* 4. Timeline & Preferred Contact Method */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="flex flex-col gap-1.5">
-              <label htmlFor="estimatedTimeline" className="text-xs font-mono font-semibold text-industrial-platinum">
+              <label htmlFor="estimatedTimeline" className="text-xs font-mono font-semibold text-[#64748B]">
                 Estimated Project Timeline
               </label>
               <div className="relative">
@@ -618,25 +618,25 @@ export function ContactEnquiryForm() {
                   disabled={isSubmitting}
                   value={formData.estimatedTimeline}
                   onChange={handleChange}
-                  className="w-full h-11 px-3.5 rounded-sm bg-navy-base border border-white/10 hover:border-white/20 text-sm text-industrial-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-primary transition-colors appearance-none disabled:opacity-50"
+                  className="w-full h-11 px-3.5 rounded-sm bg-[#FAFAFA] border border-[#EFF3F7] hover:border-[#C5A059]/50 text-sm text-[#1E293B] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] transition-colors appearance-none disabled:opacity-50"
                 >
-                  <option value="immediate" className="bg-navy-void text-industrial-white">
+                  <option value="immediate" className="bg-white text-[#1E293B]">
                     Immediate Mobilization (Critical Down)
                   </option>
-                  <option value="within-month" className="bg-navy-void text-industrial-white">
+                  <option value="within-month" className="bg-white text-[#1E293B]">
                     Within 30 Days
                   </option>
-                  <option value="1-3-months" className="bg-navy-void text-industrial-white">
+                  <option value="1-3-months" className="bg-white text-[#1E293B]">
                     1 to 3 Months
                   </option>
-                  <option value="scheduled-turnaround" className="bg-navy-void text-industrial-white">
+                  <option value="scheduled-turnaround" className="bg-white text-[#1E293B]">
                     Scheduled Turnaround / Shutdown
                   </option>
-                  <option value="exploratory" className="bg-navy-void text-industrial-white">
+                  <option value="exploratory" className="bg-white text-[#1E293B]">
                     Planning / Budgetary Exploration
                   </option>
                 </select>
-                <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3.5 text-industrial-silver">
+                <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3.5 text-[#94A3B8]">
                   <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20">
                     <path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" />
                   </svg>
@@ -645,7 +645,7 @@ export function ContactEnquiryForm() {
             </div>
 
             <div className="flex flex-col gap-1.5">
-              <label className="text-xs font-mono font-semibold text-industrial-platinum">
+              <label className="text-xs font-mono font-semibold text-[#64748B]">
                 Preferred Response Channel
               </label>
               <div className="grid grid-cols-3 gap-2 h-11">
@@ -653,8 +653,8 @@ export function ContactEnquiryForm() {
                   <label
                     key={method}
                     className={`flex items-center justify-center gap-1.5 px-2 rounded-sm border cursor-pointer transition-colors text-xs font-mono uppercase ${formData.preferredContactMethod === method
-                        ? "bg-amber-primary/10 border-amber-primary text-amber-primary font-bold"
-                        : "bg-navy-base border-white/10 text-industrial-silver hover:border-white/20"
+                        ? "bg-[#C5A059]/10 border-[#C5A059] text-[#C5A059] font-bold"
+                        : "bg-[#FAFAFA] border-[#EFF3F7] text-[#94A3B8] hover:border-[#C5A059]/50"
                       }`}
                   >
                     <input
@@ -675,10 +675,10 @@ export function ContactEnquiryForm() {
           {/* 5. Machinery Description & Scope of Work */}
           <div className="flex flex-col gap-1.5">
             <div className="flex items-center justify-between">
-              <label htmlFor="description" className="text-xs font-mono font-semibold text-industrial-platinum">
-                Equipment Description &amp; Scope of Work <span className="text-amber-primary" aria-hidden="true">*</span>
+              <label htmlFor="description" className="text-xs font-mono font-semibold text-[#64748B]">
+                Equipment Description & Scope of Work <span className="text-[#C5A059]" aria-hidden="true">*</span>
               </label>
-              <span className="text-[10px] font-mono text-industrial-silver">
+              <span className="text-[10px] font-mono text-[#94A3B8]">
                 {formData.description.length} / 3500 chars
               </span>
             </div>
@@ -691,7 +691,7 @@ export function ContactEnquiryForm() {
               value={formData.description}
               onChange={handleChange}
               placeholder="Detail your rotating machinery symptoms (e.g. high vibration, mechanical seal leakage, shaft runout, impeller erosion) or required procurement parts and specifications..."
-              className={`w-full p-3.5 rounded-sm bg-navy-base border text-sm text-industrial-white placeholder:text-industrial-silver/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-primary transition-colors resize-y min-h-[110px] disabled:opacity-50 ${errors.description ? "border-telemetry-red" : "border-white/10 hover:border-white/20"
+              className={`w-full p-3.5 rounded-sm bg-[#FAFAFA] border text-sm text-[#1E293B] placeholder:text-[#94A3B8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] transition-colors resize-y min-h-[110px] disabled:opacity-50 ${errors.description ? "border-telemetry-red" : "border-[#EFF3F7] hover:border-[#C5A059]/50"
                 }`}
               aria-invalid={errors.description ? "true" : undefined}
               aria-describedby={errors.description ? "description-error" : undefined}
@@ -706,8 +706,8 @@ export function ContactEnquiryForm() {
 
           {/* 6. Additional Notes / Equipment Tags (Optional) */}
           <div className="flex flex-col gap-1.5">
-            <label htmlFor="additionalNotes" className="text-xs font-mono font-semibold text-industrial-platinum">
-              Equipment Tag Numbers, Make/Model, or Specifications <span className="text-industrial-silver font-normal">(Optional)</span>
+            <label htmlFor="additionalNotes" className="text-xs font-mono font-semibold text-[#64748B]">
+              Equipment Tag Numbers, Make/Model, or Specifications <span className="text-[#94A3B8] font-normal">(Optional)</span>
             </label>
             <input
               type="text"
@@ -717,14 +717,14 @@ export function ContactEnquiryForm() {
               value={formData.additionalNotes}
               onChange={handleChange}
               placeholder="e.g. Pump Tag: P-102A, Sulzer MSD 4-stage, 355kW WEG Motor"
-              className="w-full h-11 px-3.5 rounded-sm bg-navy-base border border-white/10 hover:border-white/20 text-sm text-industrial-white placeholder:text-industrial-silver/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-primary transition-colors disabled:opacity-50"
+              className="w-full h-11 px-3.5 rounded-sm bg-[#FAFAFA] border border-[#EFF3F7] hover:border-[#C5A059]/50 text-sm text-[#1E293B] placeholder:text-[#94A3B8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] transition-colors disabled:opacity-50"
             />
           </div>
 
           {/* Submit Action */}
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div className="text-[11px] text-industrial-silver font-mono">
-              <span className="text-amber-primary font-bold">*</span> Mandatory fields for engineering evaluation
+            <div className="text-[11px] text-[#94A3B8] font-mono">
+              <span className="text-[#C5A059] font-bold">*</span> Mandatory fields for engineering evaluation
             </div>
 
             <Button
@@ -736,7 +736,7 @@ export function ContactEnquiryForm() {
             >
               {isSubmitting ? (
                 <span className="inline-flex items-center gap-2">
-                  <Loader2 className="w-4 h-4 animate-spin text-navy-void" aria-hidden="true" />
+                  <Loader2 className="w-4 h-4 animate-spin text-[#FAFAFA]" aria-hidden="true" />
                   <span>Transmitting RFQ...</span>
                 </span>
               ) : (
