@@ -49,8 +49,9 @@ const config: Config = {
         },
       },
       fontFamily: {
-        display: ["var(--font-inter)", "sans-serif"],
-        body: ["var(--font-inter)", "sans-serif"],
+        display: ["var(--font-poppins)", "system-ui", "sans-serif"],
+        body: ["var(--font-rubik)", "system-ui", "sans-serif"],
+        sans: ["var(--font-rubik)", "system-ui", "sans-serif"],
         mono: ["var(--font-jetbrains)", "monospace"],
       },
       fontSize: {

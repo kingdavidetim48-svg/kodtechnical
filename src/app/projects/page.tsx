@@ -106,7 +106,7 @@ export default function ProjectsPage() {
                 <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                 FIELD OPERATIONS
               </span>
-              <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight text-[#1E293B] leading-[1.08]">
+              <h1 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-bold tracking-tight text-[#1E293B] leading-[1.12]">
                 On-Site <span className="text-gradient-gold">Photography</span>
               </h1>
               <p className="text-base sm:text-lg text-[#64748B] leading-relaxed font-normal mt-1">
@@ -127,7 +127,7 @@ export default function ProjectsPage() {
                   <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                   Authenticated Field Photography
                 </span>
-                <h2 id="field-gallery-heading" className="font-display text-3xl sm:text-4xl font-extrabold text-[#1E293B] mt-2 leading-tight">
+                <h2 id="field-gallery-heading" className="font-display text-3xl sm:text-4xl font-bold text-[#1E293B] mt-2 leading-tight">
                   Equipment & Site Operations Record
                 </h2>
               </div>
@@ -149,10 +149,10 @@ export default function ProjectsPage() {
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
                   />
                   <figcaption className="absolute bottom-0 left-0 right-0 p-4 flex items-end justify-between bg-gradient-to-t from-[#1E293B]/90 via-[#1E293B]/10 to-transparent">
-                    <span className="font-mono text-[11px] text-[#FAFAFA] font-semibold backdrop-blur-sm">
+                    <span className="font-body text-xs text-[#FAFAFA] font-semibold backdrop-blur-sm">
                       {photo.title}
                     </span>
-                    <span className="font-mono text-[9px] uppercase tracking-wider text-[#FAFAFA] bg-[#C5A059]/80 backdrop-blur-sm px-2 py-0.5 rounded-sm border border-[#C5A059]/80">
+                    <span className="font-mono text-xs uppercase tracking-wider text-[#FAFAFA] bg-[#C5A059]/80 backdrop-blur-sm px-2 py-0.5 rounded-sm border border-[#C5A059]/80">
                       KOD Technical
                     </span>
                   </figcaption>
@@ -177,7 +177,7 @@ export default function ProjectsPage() {
                   <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                   Engineering Consultation
                 </span>
-                <h2 id="discuss-project-heading" className="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#1E293B] leading-tight">
+                <h2 id="discuss-project-heading" className="font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-[#1E293B] leading-tight">
                   Planning a Turnaround or Facing a Breakdown?
                 </h2>
                 <p className="text-sm sm:text-base text-[#64748B] leading-relaxed">

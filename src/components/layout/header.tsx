@@ -40,21 +40,21 @@ export function Header() {
             aria-label="KOD Technical Services Home"
           >
             {/* Official KOD Globe Logo */}
-            <div className="w-10 h-10 relative flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+            <div className="w-9 h-9 sm:w-10 sm:h-10 relative flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
               <Image
                 src="/images/brand/kod-logo-icon.png"
                 alt="KOD Technical Services logo"
                 width={40}
                 height={40}
-                className="w-10 h-10 object-contain"
+                className="w-full h-full object-contain"
                 priority
               />
             </div>
             <div className="flex flex-col">
-              <span className="font-body text-lg sm:text-xl font-extrabold tracking-tight text-[#1E293B] leading-none">
+              <span className="font-display text-base sm:text-xl font-bold tracking-tight text-[#1E293B] leading-none">
                 KOD <span className="text-gradient-gold">TECHNICAL</span>
               </span>
-              <span className="font-mono text-[9px] sm:text-[10px] font-bold tracking-[0.16em] text-[#64748B] uppercase mt-1">
+              <span className="hidden sm:block font-mono text-[10px] font-semibold tracking-[0.14em] text-[#64748B] uppercase mt-1">
                 Rotating Equipment &bull; Port Harcourt
               </span>
             </div>
@@ -96,7 +96,7 @@ export function Header() {
           <div className="flex items-center gap-2 md:hidden">
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center h-9 px-4 text-xs font-semibold rounded-sm bg-[#C5A059] text-white hover:bg-[#B28D46] transition-colors"
+              className="hidden sm:inline-flex items-center justify-center h-9 px-4 text-xs font-semibold rounded-sm bg-[#C5A059] text-white hover:bg-[#B28D46] transition-colors"
             >
               Contact
             </Link>

@@ -42,7 +42,7 @@ export default function HomePage() {
     <div className="flex flex-col bg-[#FAFAFA]">
       {/* ── 1. HERO ── */}
       <section
-        className="relative min-h-[calc(100vh-5rem)] flex items-center overflow-hidden py-16 sm:py-20 lg:py-28 bg-[#FAFAFA] border-b border-[#EFF3F7]"
+        className="relative flex items-center overflow-hidden py-14 sm:py-20 lg:py-24 bg-[#FAFAFA] border-b border-[#EFF3F7]"
         aria-labelledby="hero-heading"
       >
         <Container size="default">
@@ -66,7 +66,7 @@ export default function HomePage() {
               <Reveal direction="up" delay={75}>
                 <h1
                   id="hero-heading"
-                  className="font-display text-4xl sm:text-5xl lg:text-[4rem] font-extrabold tracking-tight text-[#1E293B] leading-[1.08]"
+                  className="font-display text-3xl sm:text-5xl lg:text-[3.5rem] font-bold tracking-tight text-[#1E293B] leading-[1.1]"
                 >
                   Engineering Precision for Critical{" "}
                   <span className="text-gradient-gold block sm:inline">Rotating Machinery</span>
@@ -209,7 +209,7 @@ export default function HomePage() {
                 </span>
                 <h2
                   id="about-heading"
-                  className="font-display text-3xl sm:text-4xl font-extrabold text-[#1E293B] leading-tight mt-2"
+                  className="font-display text-3xl sm:text-4xl font-bold text-[#1E293B] leading-tight mt-2"
                 >
                   Indigenous Technical Precision for{" "}
                   <span className="text-gradient-gold">Nigeria&apos;s Energy Sector</span>
@@ -304,7 +304,7 @@ export default function HomePage() {
                 </span>
                 <h2
                   id="services-heading"
-                  className="font-display text-3xl sm:text-4xl font-extrabold text-[#1E293B] mt-2 leading-tight"
+                  className="font-display text-3xl sm:text-4xl font-bold text-[#1E293B] mt-2 leading-tight"
                 >
                   Core Engineering Disciplines
                 </h2>
@@ -341,7 +341,7 @@ export default function HomePage() {
                     </Badge>
                   </div>
 
-                  <h3 className="font-display text-xl font-extrabold text-[#1E293B] group-hover:text-[#C5A059] transition-colors leading-snug">
+                  <h3 className="font-display text-xl font-semibold text-[#1E293B] group-hover:text-[#C5A059] transition-colors leading-snug">
                     {service.title}
                   </h3>
 
@@ -380,7 +380,7 @@ export default function HomePage() {
                 </span>
                 <h2
                   id="gallery-heading"
-                  className="font-display text-3xl sm:text-4xl font-extrabold text-[#1E293B] mt-2 leading-tight"
+                  className="font-display text-3xl sm:text-4xl font-bold text-[#1E293B] mt-2 leading-tight"
                 >
                   On Site With Our Engineers
                 </h2>
@@ -451,7 +451,7 @@ export default function HomePage() {
               </span>
               <h2
                 id="clients-heading"
-                className="font-display text-2xl sm:text-3xl font-extrabold text-[#1E293B] mt-2"
+                className="font-display text-2xl sm:text-3xl font-bold text-[#1E293B] mt-2"
               >
                 Trusted by Industry Operators
               </h2>
@@ -498,7 +498,7 @@ export default function HomePage() {
               <div className="flex flex-col gap-3 max-w-2xl">
                 <h2
                   id="contact-cta-heading"
-                  className="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#1E293B] leading-tight"
+                  className="font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-[#1E293B] leading-tight"
                 >
                   Have a Rotating Equipment Scope?
                 </h2>

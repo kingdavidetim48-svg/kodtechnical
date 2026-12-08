@@ -37,7 +37,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       secondary:
         "bg-transparent text-[#1E293B] border border-[#1E293B]/20 font-semibold hover:bg-[#F5F7FA] hover:border-[#C5A059] transition-all",
       ghost:
-        "bg-transparent text-[#C5A059] hover:text-[#B28D46] font-mono lowercase tracking-normal px-0 hover:bg-transparent transition-colors",
+        "bg-transparent text-[#C5A059] hover:text-[#B28D46] font-semibold tracking-normal px-0 hover:bg-transparent transition-colors",
       outline:
         "bg-transparent text-[#1E293B] border border-[#1E293B] hover:bg-[#1E293B] hover:text-white transition-all",
       dark:

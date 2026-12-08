@@ -40,26 +40,26 @@ export default function TermsPage() {
           <span className="w-1.5 h-1.5 bg-[#C5A059]" />
           LEGAL &amp; COMPLIANCE
         </span>
-        <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1E293B] mb-8 tracking-tight">
+        <h1 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-[#1E293B] mb-8 tracking-tight">
           Terms of <span className="text-gradient-gold">Commercial Engagement</span>
         </h1>
         <div className="flex flex-col gap-6 text-sm leading-relaxed text-[#64748B] p-8 sm:p-10 rounded-sm bg-white border border-[#EFF3F7] shadow-[0_4px_14px_rgba(30,41,59,0.06)]">
           <p>
             Welcome to {COMPANY_INFO.name}. By accessing our technical website, engineering service catalog, and communication channels, you agree to the following terms and conditions.
           </p>
-          <h2 className="font-display text-xl font-extrabold text-[#1E293B] mt-4 border-b border-[#EFF3F7] pb-2">
+          <h2 className="font-display text-xl font-semibold text-[#1E293B] mt-4 border-b border-[#EFF3F7] pb-2">
             1. Engineering Scope &amp; Quotations
           </h2>
           <p>
             Technical descriptions, capabilities, and standards referenced on this website represent general service capabilities. Formal contractual scopes, pricing, tolerances, and turnaround schedules are governed exclusively by formal, written quotations issued by authorized KOD Technical Services representatives.
           </p>
-          <h2 className="font-display text-xl font-extrabold text-[#1E293B] mt-4 border-b border-[#EFF3F7] pb-2">
+          <h2 className="font-display text-xl font-semibold text-[#1E293B] mt-4 border-b border-[#EFF3F7] pb-2">
             2. Intellectual Property
           </h2>
           <p>
             All brand elements, engineering diagrams, technical copy, and visual identity tokens are the intellectual property of {COMPANY_INFO.name}.
           </p>
-          <h2 className="font-display text-xl font-extrabold text-[#1E293B] mt-4 border-b border-[#EFF3F7] pb-2">
+          <h2 className="font-display text-xl font-semibold text-[#1E293B] mt-4 border-b border-[#EFF3F7] pb-2">
             3. Contact &amp; Inquiries
           </h2>
           <p>

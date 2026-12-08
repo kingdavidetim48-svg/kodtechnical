@@ -72,7 +72,7 @@ export default function ContactPage() {
                 <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                 FACILITY & TECHNICAL DISPATCH &bull; PORT HARCOURT
               </span>
-              <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight text-[#1E293B] leading-[1.08]">
+              <h1 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-bold tracking-tight text-[#1E293B] leading-[1.12]">
                 Connect with Our <span className="text-gradient-gold">Engineering Operations Desk</span>
               </h1>
               <p className="text-base sm:text-lg text-[#64748B] leading-relaxed font-normal mt-1">
@@ -99,7 +99,7 @@ export default function ContactPage() {
                     <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                     VERIFIED DIRECT CHANNELS
                   </span>
-                  <h3 className="font-display text-2xl font-extrabold text-[#1E293B]">
+                  <h3 className="font-display text-2xl font-bold text-[#1E293B]">
                     Direct Operational Coordinates
                   </h3>
                   <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
@@ -119,7 +119,7 @@ export default function ContactPage() {
                   </div>
                   <a
                     href={`tel:${COMPANY_INFO.primaryPhoneRaw}`}
-                    className="font-mono text-xl sm:text-2xl font-extrabold text-[#1E293B] hover:text-[#C5A059] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] rounded-sm w-fit"
+                    className="font-display text-xl sm:text-2xl font-bold text-[#1E293B] hover:text-[#C5A059] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] rounded-sm w-fit"
                   >
                     {COMPANY_INFO.primaryPhone}
                   </a>
@@ -144,7 +144,7 @@ export default function ContactPage() {
                   </span>
                   <a
                     href={`tel:${COMPANY_INFO.alternatePhoneRaw}`}
-                    className="font-mono text-lg sm:text-xl font-extrabold text-[#1E293B] hover:text-[#C5A059] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] rounded-sm w-fit"
+                    className="font-display text-lg sm:text-xl font-bold text-[#1E293B] hover:text-[#C5A059] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] rounded-sm w-fit"
                   >
                     {COMPANY_INFO.alternatePhone}
                   </a>
@@ -169,7 +169,7 @@ export default function ContactPage() {
                   </span>
                   <a
                     href={`mailto:${COMPANY_INFO.primaryEmail}`}
-                    className="font-mono text-base sm:text-lg font-extrabold text-[#1E293B] hover:text-[#C5A059] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] rounded-sm w-fit break-all"
+                    className="font-display text-base sm:text-lg font-semibold text-[#1E293B] hover:text-[#C5A059] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] rounded-sm w-fit break-all"
                   >
                     {COMPANY_INFO.primaryEmail}
                   </a>
@@ -193,7 +193,7 @@ export default function ContactPage() {
                     <MessageSquare className="w-4 h-4" aria-hidden="true" />
                     <span>DIRECT WHATSAPP DISPATCH</span>
                   </div>
-                  <h4 className="font-display text-base font-extrabold text-[#1E293B]">
+                  <h4 className="font-display text-base font-semibold text-[#1E293B]">
                     Field Engineer WhatsApp Connect
                   </h4>
                   <p className="text-xs text-[#64748B] leading-relaxed">
@@ -233,7 +233,7 @@ export default function ContactPage() {
                   <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                   PHYSICAL FACILITY
                 </span>
-                <h2 id="facility-location-heading" className="font-display text-3xl font-extrabold text-[#1E293B] mt-1 leading-tight">
+                <h2 id="facility-location-heading" className="font-display text-3xl font-bold text-[#1E293B] mt-1 leading-tight">
                   Port Harcourt Workshop & Head Office
                 </h2>
                 <p className="text-sm sm:text-base text-[#64748B] leading-relaxed mt-3">
@@ -247,7 +247,7 @@ export default function ContactPage() {
                       <span className="font-mono text-xs font-bold uppercase text-[#94A3B8]">
                         Official Physical Address:
                       </span>
-                      <span className="text-sm font-mono text-[#1E293B] leading-relaxed">
+                      <span className="text-sm text-[#1E293B] leading-relaxed">
                         {COMPANY_INFO.headquarters}
                       </span>
                     </div>
@@ -259,7 +259,7 @@ export default function ContactPage() {
                       <span className="font-mono text-xs font-bold uppercase text-[#94A3B8]">
                         Operating Hours:
                       </span>
-                      <span className="text-sm text-[#1E293B] font-mono">
+                      <span className="text-sm text-[#1E293B]">
                         {COMPANY_INFO.operatingHours}
                       </span>
                       <span className="text-xs text-[#64748B]">
@@ -291,14 +291,14 @@ export default function ContactPage() {
                   <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#8C733E]">
                     ENGINEERING RFQ CHECKLIST
                   </span>
-                  <h3 className="font-display text-xl font-extrabold text-[#1E293B]">
+                  <h3 className="font-display text-xl font-semibold text-[#1E293B]">
                     Preparing Your Scope for Rapid Assessment
                   </h3>
                   <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
                     To accelerate engineering review and provide accurate technical recommendations, please include as much of the following data as possible when contacting our desk:
                   </p>
 
-                  <ul className="flex flex-col gap-3 text-xs sm:text-sm text-[#64748B] font-mono pt-2">
+                  <ul className="flex flex-col gap-3 text-sm text-[#64748B] pt-2">
                     <li className="flex items-start gap-2.5">
                       <span className="text-[#C5A059] font-bold">01.</span>
                       <span><strong>Equipment Identity:</strong> Make, model, casing configuration (e.g., end-suction, horizontal split-case, multi-stage), and nameplate serial number.</span>

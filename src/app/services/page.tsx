@@ -31,6 +31,14 @@ export const metadata: Metadata = {
 };
 
 export default function ServicesPage() {
+  const categoryCounts = ENGINEERING_SERVICES.reduce<Record<string, number>>(
+    (acc, service) => {
+      acc[service.category] = (acc[service.category] ?? 0) + 1;
+      return acc;
+    },
+    {}
+  );
+
   const categoryIcons = {
     "Rotating Machinery": <Cog className="w-4 h-4 text-[#64748B]" aria-hidden="true" />,
     "Precision Maintenance": <Wrench className="w-4 h-4 text-[#C5A059]" aria-hidden="true" />,
@@ -73,7 +81,7 @@ export default function ServicesPage() {
                 <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                 TECHNICAL CAPABILITIES &bull; PORT HARCOURT
               </span>
-              <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight text-[#1E293B] leading-[1.08]">
+              <h1 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-bold tracking-tight text-[#1E293B] leading-[1.12]">
                 11 Core Engineering & <span className="text-gradient-gold">Industrial Disciplines</span>
               </h1>
               <p className="text-base sm:text-lg text-[#64748B] leading-relaxed font-normal mt-1">
@@ -91,22 +99,22 @@ export default function ServicesPage() {
           <Reveal direction="up">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
               <div>
-                <h2 id="services-catalog-heading" className="font-display text-2xl sm:text-3xl font-extrabold text-[#1E293B]">
+                <h2 id="services-catalog-heading" className="font-display text-2xl sm:text-3xl font-bold text-[#1E293B]">
                   Comprehensive Service Directory
                 </h2>
                 <p className="text-sm text-[#64748B] mt-1.5 max-w-2xl">
                   Each service is backed by experienced mechanical engineers and our Port Harcourt machine shop. Click any discipline to review technical scope, covered machinery, and inquiry guidelines.
                 </p>
               </div>
-              <div className="flex flex-wrap gap-2 text-xs font-mono shrink-0">
+              <div className="flex flex-wrap gap-2 text-xs font-mono min-w-0">
                 <span className="px-3 py-1.5 rounded-sm border border-[#C5A059]/30 bg-[#C5A059]/10 text-[#C5A059] font-bold">
-                  Rotating Machinery (5)
+                  Rotating Machinery ({categoryCounts["Rotating Machinery"] ?? 0})
                 </span>
                 <span className="px-3 py-1.5 rounded-sm border border-[#C5A059]/30 bg-[#C5A059]/10 text-[#C5A059] font-bold">
-                  Precision Maintenance (3)
+                  Precision Maintenance ({categoryCounts["Precision Maintenance"] ?? 0})
                 </span>
                 <span className="px-3 py-1.5 rounded-sm border border-[#EFF3F7] text-[#64748B] font-bold">
-                  Industrial Supply (3)
+                  Industrial Supply ({categoryCounts["Industrial Supply"] ?? 0})
                 </span>
               </div>
             </div>
@@ -140,7 +148,7 @@ export default function ServicesPage() {
                     </div>
                   </div>
 
-                  <h3 className="font-display text-xl font-extrabold text-[#1E293B] group-hover:text-[#C5A059] transition-colors leading-snug">
+                  <h3 className="font-display text-xl font-semibold text-[#1E293B] group-hover:text-[#C5A059] transition-colors leading-snug">
                     {service.title}
                   </h3>
 
@@ -185,7 +193,7 @@ export default function ServicesPage() {
                 <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#8C733E]">
                   TECHNICAL INQUIRIES & WORK SCOPES
                 </span>
-                <h3 className="font-display text-2xl font-extrabold text-[#1E293B]">
+                <h3 className="font-display text-2xl font-bold text-[#1E293B]">
                   Need to discuss a specific rotating machinery challenge?
                 </h3>
                 <p className="text-sm text-[#64748B] leading-relaxed">

@@ -40,26 +40,26 @@ export default function PrivacyPage() {
           <span className="w-1.5 h-1.5 bg-[#C5A059]" />
           LEGAL &amp; COMPLIANCE
         </span>
-        <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1E293B] mb-8 tracking-tight">
+        <h1 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-[#1E293B] mb-8 tracking-tight">
           Privacy Policy &amp; <span className="text-gradient-gold">Client Confidentiality</span>
         </h1>
         <div className="flex flex-col gap-6 text-sm leading-relaxed text-[#64748B] p-8 sm:p-10 rounded-sm bg-white border border-[#EFF3F7] shadow-[0_4px_14px_rgba(30,41,59,0.06)]">
           <p>
             At {COMPANY_INFO.name}, we treat proprietary client engineering information, equipment datasheets, facility locations, and procurement inquiries with strict confidentiality.
           </p>
-          <h2 className="font-display text-xl font-extrabold text-[#1E293B] mt-4 border-b border-[#EFF3F7] pb-2">
+          <h2 className="font-display text-xl font-semibold text-[#1E293B] mt-4 border-b border-[#EFF3F7] pb-2">
             1. Information Collection &amp; Use
           </h2>
           <p>
             We only collect operational and technical contact information voluntarily submitted by asset owners, plant managers, and procurement personnel for the express purpose of technical evaluation, RFQ generation, and servicing contract execution.
           </p>
-          <h2 className="font-display text-xl font-extrabold text-[#1E293B] mt-4 border-b border-[#EFF3F7] pb-2">
+          <h2 className="font-display text-xl font-semibold text-[#1E293B] mt-4 border-b border-[#EFF3F7] pb-2">
             2. Proprietary Engineering Data
           </h2>
           <p>
             Equipment specifications, failure reports, vibration telemetry, and machine shop schematics shared with KOD Technical Services are protected under standard non-disclosure practices and are never shared with unauthorized third parties.
           </p>
-          <h2 className="font-display text-xl font-extrabold text-[#1E293B] mt-4 border-b border-[#EFF3F7] pb-2">
+          <h2 className="font-display text-xl font-semibold text-[#1E293B] mt-4 border-b border-[#EFF3F7] pb-2">
             3. Direct Inquiries
           </h2>
           <p>

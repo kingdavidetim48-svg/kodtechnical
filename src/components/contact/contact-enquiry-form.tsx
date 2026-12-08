@@ -283,7 +283,7 @@ export function ContactEnquiryForm() {
             PORT HARCOURT &bull; RFQ PORTAL
           </span>
         </div>
-        <h3 className="font-display text-2xl font-extrabold text-[#1E293B]">
+        <h3 className="font-display text-2xl font-bold text-[#1E293B]">
           Request for Quotation (RFQ)
         </h3>
         <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">

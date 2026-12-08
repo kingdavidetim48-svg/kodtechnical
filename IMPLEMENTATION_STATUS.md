@@ -27,6 +27,7 @@
 | **Chapter 14** | **Live RFQ Delivery Activation Readiness** | **COMPLETED (SYSTEM READY FOR AUTHORIZED ACTIVATION — PENDING EXTERNAL TOGGLE & INBOX RECEIPT)** | **2026-11-18** |
 | **Chapter 15** | **Golden Precision Design System Overhaul & Premium Visual Redesign** | **COMPLETED** | **2026-11-19** |
 | **Chapter 16** | **Formspree Endpoint Migration (`moedwrob`)** | **COMPLETED** | **2026-11-19** |
+| **Chapter 17** | **Client Feedback Typography & Footer Alignment** | **COMPLETED** | **2026-12-08** |
 
 ---
 

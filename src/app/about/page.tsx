@@ -68,7 +68,7 @@ export default function AboutPage() {
                 <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                 ABOUT OUR COMPANY &bull; PORT HARCOURT, NIGERIA
               </span>
-              <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight text-[#1E293B] leading-[1.08]">
+              <h1 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-bold tracking-tight text-[#1E293B] leading-[1.12]">
                 Indigenous Technical Precision for Nigeria&apos;s <span className="text-gradient-gold">Energy Sector</span>
               </h1>
               <p className="text-base sm:text-lg text-[#64748B] leading-relaxed font-normal mt-1">
@@ -91,7 +91,7 @@ export default function AboutPage() {
                   OUR MISSION
                 </span>
               </div>
-              <h3 className="font-display text-2xl font-extrabold text-[#1E293B]">
+              <h3 className="font-display text-2xl font-semibold text-[#1E293B]">
                 Leadership in Oil &amp; Gas Servicing
               </h3>
               <p className="text-base text-[#64748B] leading-relaxed italic">
@@ -109,7 +109,7 @@ export default function AboutPage() {
                   OUR VISION
                 </span>
               </div>
-              <h3 className="font-display text-2xl font-extrabold text-[#1E293B]">
+              <h3 className="font-display text-2xl font-semibold text-[#1E293B]">
                 Leading-Edge Technology &amp; Global Competitiveness
               </h3>
               <p className="text-base text-[#64748B] leading-relaxed italic">
@@ -132,7 +132,7 @@ export default function AboutPage() {
                 <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                 FOUNDATIONAL PRINCIPLES
               </span>
-              <h2 className="font-display text-3xl font-extrabold text-[#1E293B] mt-2 leading-tight">
+              <h2 className="font-display text-3xl font-bold text-[#1E293B] mt-2 leading-tight">
                 C.O.R.E Values: Integrity, Commitment &amp; Excellence
               </h2>
               <p className="text-sm sm:text-base text-[#64748B] mt-2 leading-relaxed">
@@ -150,7 +150,7 @@ export default function AboutPage() {
                 <div className="w-11 h-11 rounded-sm bg-[#C5A059]/15 border border-[#C5A059]/30 flex items-center justify-center text-[#8C733E]">
                   {val.title.charAt(0)}
                 </div>
-                <h3 className="font-display text-xl font-extrabold text-[#1E293B]">
+                <h3 className="font-display text-xl font-semibold text-[#1E293B]">
                   {val.title}
                 </h3>
                 <p className="text-sm text-[#64748B] leading-relaxed">
@@ -172,7 +172,7 @@ export default function AboutPage() {
                   <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                   ENGINEERING PHILOSOPHY
                 </span>
-                <h2 className="font-display text-3xl font-extrabold text-[#1E293B] leading-tight mt-2">
+                <h2 className="font-display text-3xl font-bold text-[#1E293B] leading-tight mt-2">
                   Root-Cause Resolution for High-Consequence Machinery
                 </h2>
                 <p className="text-base text-[#64748B] leading-relaxed mt-2">
@@ -218,7 +218,7 @@ export default function AboutPage() {
                   <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#8C733E]">
                     SERVICE SCOPE AT A GLANCE
                   </span>
-                  <h3 className="font-display text-xl font-extrabold text-[#1E293B]">
+                  <h3 className="font-display text-xl font-semibold text-[#1E293B]">
                     11 Core Engineering Services
                   </h3>
                   <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
@@ -268,7 +268,7 @@ export default function AboutPage() {
                   <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                   FACILITY & OPERATIONS
                 </span>
-                <h2 className="font-display text-3xl font-extrabold text-[#1E293B] mt-1 leading-tight">
+                <h2 className="font-display text-3xl font-bold text-[#1E293B] mt-1 leading-tight">
                   Port Harcourt Machine Shop & Operations Center
                 </h2>
                 <p className="text-sm sm:text-base text-[#64748B] leading-relaxed mt-3">
@@ -317,7 +317,7 @@ export default function AboutPage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#1E293B]/80 via-transparent to-transparent pointer-events-none" />
                   <div className="absolute bottom-2.5 left-2.5 right-2.5">
-                    <span className="font-mono text-[10px] text-[#FAFAFA] bg-[#1E293B]/85 px-2.5 py-1 rounded-sm uppercase tracking-wider backdrop-blur-sm border border-[#1E293B]/20">
+                    <span className="font-mono text-xs text-[#FAFAFA] bg-[#1E293B]/85 px-2.5 py-1 rounded-sm uppercase tracking-wider backdrop-blur-sm border border-[#1E293B]/20">
                       Gas Compressor Station
                     </span>
                   </div>
@@ -333,7 +333,7 @@ export default function AboutPage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#1E293B]/80 via-transparent to-transparent pointer-events-none" />
                   <div className="absolute bottom-2.5 left-2.5 right-2.5">
-                    <span className="font-mono text-[10px] text-[#FAFAFA] bg-[#1E293B]/85 px-2.5 py-1 rounded-sm uppercase tracking-wider backdrop-blur-sm border border-[#1E293B]/20">
+                    <span className="font-mono text-xs text-[#FAFAFA] bg-[#1E293B]/85 px-2.5 py-1 rounded-sm uppercase tracking-wider backdrop-blur-sm border border-[#1E293B]/20">
                       Centrifugal Compressor Skid
                     </span>
                   </div>
@@ -349,7 +349,7 @@ export default function AboutPage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#1E293B]/80 via-transparent to-transparent pointer-events-none" />
                   <div className="absolute bottom-2.5 left-2.5 right-2.5">
-                    <span className="font-mono text-[10px] text-[#FAFAFA] bg-[#1E293B]/85 px-2.5 py-1 rounded-sm uppercase tracking-wider backdrop-blur-sm border border-[#1E293B]/20">
+                    <span className="font-mono text-xs text-[#FAFAFA] bg-[#1E293B]/85 px-2.5 py-1 rounded-sm uppercase tracking-wider backdrop-blur-sm border border-[#1E293B]/20">
                       NOV Multiplex Pump Servicing
                     </span>
                   </div>
@@ -365,7 +365,7 @@ export default function AboutPage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#1E293B]/80 via-transparent to-transparent pointer-events-none" />
                   <div className="absolute bottom-2.5 left-2.5 right-2.5">
-                    <span className="font-mono text-[10px] text-[#FAFAFA] bg-[#1E293B]/85 px-2.5 py-1 rounded-sm uppercase tracking-wider backdrop-blur-sm border border-[#1E293B]/20">
+                    <span className="font-mono text-xs text-[#FAFAFA] bg-[#1E293B]/85 px-2.5 py-1 rounded-sm uppercase tracking-wider backdrop-blur-sm border border-[#1E293B]/20">
                       Gas Manifold Maintenance Crew
                     </span>
                   </div>
@@ -384,7 +384,7 @@ export default function AboutPage() {
                   <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#8C733E]">
                     TECHNICAL CONSULTATION
                   </span>
-                  <h3 className="font-display text-xl font-extrabold text-[#1E293B]">
+                  <h3 className="font-display text-xl font-semibold text-[#1E293B]">
                     Connect With Our Engineering Desk
                   </h3>
                   <p className="text-sm text-[#64748B] leading-relaxed">

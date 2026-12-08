@@ -1,6 +1,35 @@
 # Changelog — KOD Technical Services Website Rebuild
 
-All notable changes across the 16 execution chapters will be documented in this file.
+All notable changes across the execution chapters will be documented in this file.
+
+---
+
+## [Chapter 17: Client Feedback Typography & Footer Alignment] — 2026-12-08
+
+### Changed
+- **Typography Pairing (`Poppins` + `Rubik` + `JetBrains Mono`)**:
+  - `src/app/layout.tsx`: Replaced `Inter` with Google Fonts `Poppins` (weights 400–800, `--font-poppins`) for headings and `Rubik` (weights 400–700, `--font-rubik`) for body/UI, retaining `JetBrains_Mono` (`--font-jetbrains`) strictly for technical kickers, tolerances, and reference IDs.
+  - `tailwind.config.ts`: Mapped `fontFamily.display` to `--font-poppins` and `fontFamily.body` / `fontFamily.sans` to `--font-rubik`.
+  - `src/app/globals.css`: Updated `body`, `h1`–`h6`, and `.metric-numeral` font families, restored `.gold-hairline` gradient divider, and defined `.hud-bracket-tl/tr/bl/br` corner bracket utilities.
+- **Dark Industrial Footer (`src/components/layout/footer.tsx`)**:
+  - Redesigned footer on `#0F1934` dark navy canvas (bottom legal bar `#0A1124`, emergency callout strip `#142042`) with `#C5A059` gold accents and high-contrast `#CBD5E1` / `#FFFFFF` typography, aligned with the ThemeEarth *Phactorize* reference.
+  - Replaced the duplicate Legal column with a **Quick Links** company navigation column (`Home`, `About`, `Services`, `Projects`, `Contact`, `Request Quotation`), keeping *Privacy Policy* and *Terms of Service* exclusively in the bottom legal bar.
+  - Fixed low-contrast hover state on `"View All 11 Capabilities"` and increased footer contact/metadata text to `text-sm` (`14px`).
+- **Header, UI Primitives & Page Hierarchy**:
+  - `src/components/layout/header.tsx`: Applied `font-display` (`Poppins`) to the brand lockup and reduced `< 640px` mobile header crowding by hiding the secondary subtitle and duplicate mobile `Contact` button on narrow viewports.
+  - `src/components/ui/section-heading.tsx`: Fixed leftover dark-mode `text-industrial-white` / `text-industrial-platinum` classes to light-mode defaults (`text-[#1E293B]` / `text-[#64748B]`) with an optional `tone="light" | "dark"` prop.
+  - `src/components/ui/button.tsx`: Removed `font-mono lowercase` from the `ghost` button variant.
+  - `src/app/page.tsx`, `about/page.tsx`, `services/page.tsx`, `services/[slug]/page.tsx`, `projects/page.tsx`, `contact/page.tsx`, `privacy/page.tsx`, `terms/page.tsx`, `not-found.tsx`, `contact-enquiry-form.tsx`: Normalized heading weights (`font-bold` for `h1`/`h2`, `font-semibold` for `h3`/`h4`), removed `font-mono` from normal contact/checklist text, and upgraded `9px–11px` photo labels to `text-xs`.
+
+### Preserved
+- All routes, SEO metadata, RFQ validation/security controls, and `.env.local` (`RFQ_MOCK_DELIVERY=true`, `FORMSPREE_ENDPOINT=https://formspree.io/f/moedwrob`) preserved unchanged.
+
+### Quality Verification
+- `npm run type-check` → Exit 0
+- `npm run lint` → Exit 0
+- `npm run build` → Exit 0 (24 static pages generated)
+- All 8 public routes verified HTTP 200 on local production server (`next start`)
+- RFQ Test Suites: 110/110 assertions passed (`test-rfq-api.mjs`: 23/23, `test-ch13-formspree.mjs`: 52/52, `test-chapter-14-readiness.mjs`: 35/35)
 
 ---
 

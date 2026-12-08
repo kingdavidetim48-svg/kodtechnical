@@ -143,7 +143,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               </div>
             </div>
 
-            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1E293B] tracking-tight leading-tight">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-[#1E293B] tracking-tight leading-tight">
               {service.title}
             </h1>
 
@@ -166,7 +166,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                   <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                   SERVICE OVERVIEW
                 </span>
-                <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#1E293B]">
+                <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#1E293B]">
                   Technical Scope &amp; Purpose
                 </h2>
                 <p className="text-sm sm:text-base text-[#64748B] leading-relaxed">
@@ -176,7 +176,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
 
               {/* What the Service Involves */}
               <div className="p-7 sm:p-9 rounded-sm bg-white border border-[#EFF3F7] flex flex-col gap-5 shadow-[0_4px_14px_rgba(30,41,59,0.06)]">
-                <h3 className="font-display text-xl font-extrabold text-[#1E293B] flex items-center gap-2.5">
+                <h3 className="font-display text-xl font-semibold text-[#1E293B] flex items-center gap-2.5">
                   <FileText className="w-5 h-5 text-[#C5A059]" aria-hidden="true" />
                   <span>What This Service Involves</span>
                 </h3>
@@ -198,14 +198,14 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                   <span className="w-1.5 h-1.5 bg-[#C5A059]" />
                   APPLICATIONS &amp; MACHINERY
                 </span>
-                <h3 className="font-display text-2xl font-extrabold text-[#1E293B]">
+                <h3 className="font-display text-2xl font-bold text-[#1E293B]">
                   Relevant Equipment &amp; Industrial Systems
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                   {service.equipmentAndApplications.map((item, idx) => (
                     <div
                       key={idx}
-                      className="p-4 rounded-sm bg-white border border-[#EFF3F7] text-xs sm:text-sm text-[#64748B] flex items-start gap-3 font-mono"
+                      className="p-4 rounded-sm bg-white border border-[#EFF3F7] text-sm text-[#64748B] flex items-start gap-3"
                     >
                       <CheckCircle2 className="w-4 h-4 text-[#C5A059] shrink-0 mt-0.5" aria-hidden="true" />
                       <span className="leading-relaxed">{item}</span>
@@ -220,13 +220,13 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                   <HelpCircle className="w-4 h-4" aria-hidden="true" />
                   <span>RECOMMENDED INQUIRY INFORMATION</span>
                 </div>
-                <h4 className="font-display text-xl font-extrabold text-[#1E293B]">
+                <h4 className="font-display text-xl font-semibold text-[#1E293B]">
                   Typical Requirements to Discuss This Service
                 </h4>
-                <p className="text-xs sm:text-sm text-[#94A3B8] leading-relaxed">
+                <p className="text-sm text-[#64748B] leading-relaxed">
                   To help our engineers assess your requirements efficiently, having the following information ready is beneficial:
                 </p>
-                <ul className="flex flex-col gap-3 text-xs sm:text-sm text-[#64748B] font-mono">
+                <ul className="flex flex-col gap-3 text-sm text-[#64748B]">
                   {service.customerRequirements.map((req, idx) => (
                     <li key={idx} className="flex items-start gap-3">
                       <span className="w-1.5 h-1.5 rounded-none bg-[#C5A059] mt-2 shrink-0" aria-hidden="true" />
@@ -260,7 +260,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                 </div>
 
                 <div className="flex flex-col gap-2">
-                  <h3 className="font-display text-lg font-extrabold text-[#1E293B]">
+                  <h3 className="font-display text-lg font-semibold text-[#1E293B]">
                     Request Quotation for This Service
                   </h3>
                   <p className="text-xs text-[#64748B] leading-relaxed">

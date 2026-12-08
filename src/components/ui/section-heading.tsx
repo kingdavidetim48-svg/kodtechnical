@@ -6,6 +6,7 @@ interface SectionHeadingProps extends React.HTMLAttributes<HTMLDivElement> {
   title: string;
   subtitle?: string;
   align?: "left" | "center";
+  tone?: "light" | "dark";
   /** id passed to the inner <h2> for aria-labelledby on the parent <section> */
   id?: string;
 }
@@ -16,6 +17,7 @@ export function SectionHeading({
   title,
   subtitle,
   align = "left",
+  tone = "light",
   id,
   ...props
 }: SectionHeadingProps) {
@@ -29,7 +31,7 @@ export function SectionHeading({
       {...props}
     >
       {kicker && (
-        <span className="font-mono text-xs font-bold uppercase tracking-widest text-amber-primary flex items-center gap-2">
+        <span className="font-mono text-xs font-semibold uppercase tracking-widest text-[#8C733E] flex items-center gap-2">
           <span
             className="inline-block w-2 h-2 rounded-full bg-telemetry-green animate-pulse"
             aria-hidden="true"
@@ -39,12 +41,20 @@ export function SectionHeading({
       )}
       <h2
         id={id}
-        className="font-display text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-industrial-white leading-tight"
+        className={cn(
+          "font-display text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight leading-tight",
+          tone === "dark" ? "text-white" : "text-[#1E293B]"
+        )}
       >
         {title}
       </h2>
       {subtitle && (
-        <p className="text-sm sm:text-base text-industrial-platinum max-w-2xl leading-relaxed">
+        <p
+          className={cn(
+            "text-base max-w-2xl leading-relaxed",
+            tone === "dark" ? "text-[#CBD5E1]" : "text-[#64748B]"
+          )}
+        >
           {subtitle}
         </p>
       )}

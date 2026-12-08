@@ -29,7 +29,7 @@ export default function NotFound() {
           </div>
 
           <div className="flex flex-col gap-3">
-            <h1 className="font-display text-2xl sm:text-3xl font-extrabold text-[#1E293B]">
+            <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#1E293B]">
               This route does not exist
             </h1>
             <p className="text-sm text-[#64748B] leading-relaxed max-w-md">
