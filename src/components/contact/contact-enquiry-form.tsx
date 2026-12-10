@@ -644,32 +644,37 @@ export function ContactEnquiryForm() {
               </div>
             </div>
 
-            <div className="flex flex-col gap-1.5">
-              <label className="text-xs font-mono font-semibold text-[#64748B]">
+            <fieldset className="flex flex-col gap-1.5">
+              <legend className="text-xs font-mono font-semibold text-[#64748B] mb-1.5">
                 Preferred Response Channel
-              </label>
+              </legend>
               <div className="grid grid-cols-3 gap-2 h-11">
-                {(["email", "phone", "whatsapp"] as const).map((method) => (
-                  <label
-                    key={method}
-                    className={`flex items-center justify-center gap-1.5 px-2 rounded-sm border cursor-pointer transition-colors text-xs font-mono uppercase ${formData.preferredContactMethod === method
-                        ? "bg-[#C5A059]/10 border-[#C5A059] text-[#C5A059] font-bold"
-                        : "bg-[#FAFAFA] border-[#EFF3F7] text-[#94A3B8] hover:border-[#C5A059]/50"
-                      }`}
-                  >
-                    <input
-                      type="radio"
-                      name="preferredContactMethod"
-                      value={method}
-                      checked={formData.preferredContactMethod === method}
-                      onChange={handleChange}
-                      className="sr-only"
-                    />
-                    <span>{method}</span>
-                  </label>
-                ))}
+                {(["email", "phone", "whatsapp"] as const).map((method) => {
+                  const inputId = `preferredContactMethod-${method}`;
+                  return (
+                    <label
+                      key={method}
+                      htmlFor={inputId}
+                      className={`flex items-center justify-center gap-1.5 px-2 rounded-sm border cursor-pointer transition-colors text-xs font-mono uppercase focus-within:ring-2 focus-within:ring-[#C5A059] ${formData.preferredContactMethod === method
+                          ? "bg-[#C5A059]/10 border-[#C5A059] text-[#C5A059] font-bold"
+                          : "bg-[#FAFAFA] border-[#EFF3F7] text-[#94A3B8] hover:border-[#C5A059]/50"
+                        }`}
+                    >
+                      <input
+                        id={inputId}
+                        type="radio"
+                        name="preferredContactMethod"
+                        value={method}
+                        checked={formData.preferredContactMethod === method}
+                        onChange={handleChange}
+                        className="sr-only"
+                      />
+                      <span>{method}</span>
+                    </label>
+                  );
+                })}
               </div>
-            </div>
+            </fieldset>
           </div>
 
           {/* 5. Machinery Description & Scope of Work */}
