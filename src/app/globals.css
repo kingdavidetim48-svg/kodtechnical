@@ -611,4 +611,31 @@ html {
     border-bottom-width: 2px;
     border-right-width: 2px;
   }
+
+  /* Smooth infinite client logo marquee */
+  @keyframes kod-marquee {
+    0% {
+      transform: translate3d(0, 0, 0);
+    }
+    100% {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+
+  .clients-marquee-track {
+    display: flex;
+    width: max-content;
+    animation: kod-marquee 40s linear infinite;
+    will-change: transform;
+  }
+
+  .clients-marquee-wrapper:hover .clients-marquee-track {
+    animation-play-state: paused;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .clients-marquee-track {
+      animation: none;
+    }
+  }
 }

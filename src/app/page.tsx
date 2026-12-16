@@ -458,37 +458,66 @@ export default function HomePage() {
             </div>
           </Reveal>
 
-          <RevealGroup staggerMs={90} className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-5 sm:gap-6 items-start">
-            {[
-              { name: "Sahara Energy", path: "/images/clients/sahara-energy.jpg" },
-              { name: "Neconde Energy", path: "/images/clients/neconde-energy.png" },
-              { name: "ND Western", path: "/images/clients/nd-western.png" },
-              { name: "First Hydrocarbon Nigeria Limited (FHN)", path: "/images/clients/fhn-logo.jpg" },
-              { name: "Newcross Energy", path: null },
-              { name: "Heirs Holdings Oil & Gas (HHOG)", path: "/images/clients/heirs-energies.png" },
-            ].map((client) => (
-              <div key={client.name} className="flex flex-col items-center gap-2.5">
-                <div className="w-full flex items-center justify-center p-4 rounded-sm bg-white border border-[#EFF3F7] h-20 transition-all duration-300 hover:border-[#C5A059]/50 hover:shadow-[0_6px_18px_rgba(30,41,59,0.06)]">
-                  {client.path ? (
-                    <Image
-                      src={client.path}
-                      alt={`${client.name} logo`}
-                      width={140}
-                      height={70}
-                      className="object-contain max-h-12 w-auto rounded-sm opacity-90 hover:opacity-100 transition-opacity"
-                    />
-                  ) : (
-                    <span className="font-display text-xs font-bold uppercase tracking-wider text-[#1E293B] text-center leading-tight">
-                      {client.name}
-                    </span>
-                  )}
+          <div className="clients-marquee-wrapper relative overflow-hidden py-2">
+            {/* Soft edge fades */}
+            <div
+              className="pointer-events-none absolute inset-y-0 left-0 w-12 sm:w-20 z-10 bg-gradient-to-r from-white to-transparent"
+              aria-hidden="true"
+            />
+            <div
+              className="pointer-events-none absolute inset-y-0 right-0 w-12 sm:w-20 z-10 bg-gradient-to-l from-white to-transparent"
+              aria-hidden="true"
+            />
+
+            <div className="clients-marquee-track">
+              {[0, 1].map((dupIndex) => (
+                <div
+                  key={dupIndex}
+                  className="flex flex-nowrap items-start gap-5 sm:gap-6 pr-5 sm:pr-6 shrink-0"
+                  aria-hidden={dupIndex === 1 ? "true" : undefined}
+                >
+                  {[
+                    { name: "Sahara Energy", path: "/images/clients/sahara-energy.jpg" },
+                    { name: "Neconde Energy", path: "/images/clients/neconde-energy.png" },
+                    { name: "ND Western", path: "/images/clients/nd-western.png" },
+                    { name: "First Hydrocarbon Nigeria (FHN)", path: "/images/clients/fhn-logo.jpg" },
+                    { name: "Newcross Energy", path: null },
+                    { name: "Heirs Holdings Oil & Gas (HHOG)", path: "/images/clients/heirs-energies.png" },
+                    { name: "ExxonMobil", path: "/images/clients-pending-permission/exxonmobil-logo.svg" },
+                    { name: "Shell", path: "/images/clients-pending-permission/shell-logo.webp" },
+                    { name: "Chevron", path: "/images/clients-pending-permission/chevron-logo.webp" },
+                    { name: "Seplat Energy", path: "/images/clients-pending-permission/seplat-energy-logo.webp" },
+                    { name: "Agip", path: "/images/clients-pending-permission/eni-agip-logo.webp" },
+                  ].map((client) => (
+                    <div
+                      key={`${dupIndex}-${client.name}`}
+                      className="flex flex-col items-center gap-2.5 w-44 sm:w-48 shrink-0"
+                    >
+                      <div className="w-full flex items-center justify-center p-4 rounded-sm bg-white border border-[#EFF3F7] h-20 transition-all duration-300 hover:border-[#C5A059]/50 hover:shadow-[0_6px_18px_rgba(30,41,59,0.06)]">
+                        {client.path ? (
+                          <Image
+                            src={client.path}
+                            alt={dupIndex === 0 ? `${client.name} logo` : ""}
+                            width={140}
+                            height={70}
+                            className="object-contain max-h-12 w-auto rounded-sm opacity-90 hover:opacity-100 transition-opacity"
+                            unoptimized={client.path.endsWith(".svg")}
+                          />
+                        ) : (
+                          <span className="font-display text-xs font-bold uppercase tracking-wider text-[#1E293B] text-center leading-tight">
+                            {client.name}
+                          </span>
+                        )}
+                      </div>
+                      <span className="font-display text-xs font-semibold text-[#1E293B] text-center leading-snug">
+                        {client.name}
+                      </span>
+                    </div>
+                  ))}
                 </div>
-                <span className="font-display text-xs font-semibold text-[#1E293B] text-center leading-snug">
-                  {client.name}
-                </span>
-              </div>
-            ))}
-          </RevealGroup>
+              ))}
+            </div>
+          </div>
 
           <Reveal direction="up" delay={100}>
             <p className="mt-8 text-[11px] font-mono text-[#94A3B8] text-center">
