@@ -458,26 +458,32 @@ export default function HomePage() {
             </div>
           </Reveal>
 
-          <RevealGroup staggerMs={90} className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-8 items-center">
+          <RevealGroup staggerMs={90} className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-5 sm:gap-6 items-center">
             {[
-              { name: "ExxonMobil", path: "/images/clients-pending-permission/exxonmobil-logo.svg" },
-              { name: "Shell", path: "/images/clients-pending-permission/shell-logo.webp" },
-              { name: "Chevron", path: "/images/clients-pending-permission/chevron-logo.webp" },
-              { name: "Seplat Energy", path: "/images/clients-pending-permission/seplat-energy-logo.webp" },
-              { name: "Agip", path: "/images/clients-pending-permission/eni-agip-logo.webp" },
+              { name: "Sahara Energy", path: "/images/clients/sahara-energy.jpg" },
+              { name: "Neconde Energy", path: "/images/clients/neconde-energy.png" },
+              { name: "ND Western", path: "/images/clients/nd-western.png" },
+              { name: "First Hydrocarbon Nigeria Limited (FHN)", path: "/images/clients/fhn-logo.jpg" },
+              { name: "Newcross Energy", path: null },
+              { name: "Heirs Holdings Oil & Gas (HHOG)", path: "/images/clients/heirs-energies.png" },
             ].map((client) => (
               <div
                 key={client.name}
-                className="flex items-center justify-center p-5 rounded-sm bg-white border border-[#EFF3F7] h-20 transition-all duration-300 hover:border-[#C5A059]/50 hover:shadow-[0_6px_18px_rgba(30,41,59,0.06)]"
+                className="flex items-center justify-center p-4 rounded-sm bg-white border border-[#EFF3F7] h-20 transition-all duration-300 hover:border-[#C5A059]/50 hover:shadow-[0_6px_18px_rgba(30,41,59,0.06)]"
               >
-                <Image
-                  src={client.path}
-                  alt={`${client.name} logo`}
-                  width={140}
-                  height={70}
-                  className="object-contain max-h-12 w-auto opacity-80 hover:opacity-100 transition-opacity"
-                  unoptimized={client.path.endsWith(".svg")}
-                />
+                {client.path ? (
+                  <Image
+                    src={client.path}
+                    alt={`${client.name} logo`}
+                    width={140}
+                    height={70}
+                    className="object-contain max-h-12 w-auto rounded-sm opacity-90 hover:opacity-100 transition-opacity"
+                  />
+                ) : (
+                  <span className="font-display text-xs font-bold uppercase tracking-wider text-[#1E293B] text-center leading-tight">
+                    {client.name}
+                  </span>
+                )}
               </div>
             ))}
           </RevealGroup>
