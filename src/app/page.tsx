@@ -458,7 +458,7 @@ export default function HomePage() {
             </div>
           </Reveal>
 
-          <RevealGroup staggerMs={90} className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-5 sm:gap-6 items-center">
+          <RevealGroup staggerMs={90} className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-5 sm:gap-6 items-start">
             {[
               { name: "Sahara Energy", path: "/images/clients/sahara-energy.jpg" },
               { name: "Neconde Energy", path: "/images/clients/neconde-energy.png" },
@@ -467,23 +467,25 @@ export default function HomePage() {
               { name: "Newcross Energy", path: null },
               { name: "Heirs Holdings Oil & Gas (HHOG)", path: "/images/clients/heirs-energies.png" },
             ].map((client) => (
-              <div
-                key={client.name}
-                className="flex items-center justify-center p-4 rounded-sm bg-white border border-[#EFF3F7] h-20 transition-all duration-300 hover:border-[#C5A059]/50 hover:shadow-[0_6px_18px_rgba(30,41,59,0.06)]"
-              >
-                {client.path ? (
-                  <Image
-                    src={client.path}
-                    alt={`${client.name} logo`}
-                    width={140}
-                    height={70}
-                    className="object-contain max-h-12 w-auto rounded-sm opacity-90 hover:opacity-100 transition-opacity"
-                  />
-                ) : (
-                  <span className="font-display text-xs font-bold uppercase tracking-wider text-[#1E293B] text-center leading-tight">
-                    {client.name}
-                  </span>
-                )}
+              <div key={client.name} className="flex flex-col items-center gap-2.5">
+                <div className="w-full flex items-center justify-center p-4 rounded-sm bg-white border border-[#EFF3F7] h-20 transition-all duration-300 hover:border-[#C5A059]/50 hover:shadow-[0_6px_18px_rgba(30,41,59,0.06)]">
+                  {client.path ? (
+                    <Image
+                      src={client.path}
+                      alt={`${client.name} logo`}
+                      width={140}
+                      height={70}
+                      className="object-contain max-h-12 w-auto rounded-sm opacity-90 hover:opacity-100 transition-opacity"
+                    />
+                  ) : (
+                    <span className="font-display text-xs font-bold uppercase tracking-wider text-[#1E293B] text-center leading-tight">
+                      {client.name}
+                    </span>
+                  )}
+                </div>
+                <span className="font-display text-xs font-semibold text-[#1E293B] text-center leading-snug">
+                  {client.name}
+                </span>
               </div>
             ))}
           </RevealGroup>
